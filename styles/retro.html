@@ -4,106 +4,199 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>מסרק רטרו 70</title>
-<meta name="claude:search" content="דף נחיתה בעברית לסטודיו לטיפוח כלבים בסגנון רטרו של שנות השבעים: חום שוקולד, כתום, חרדל וורוד, שמש עם קרניים, קשתות פסים, כלב עם תסרוקת אפרו ומשקפי שמש, מחירון בצורת כרטיסים וגלריה בצורת עטיפות תקליטים. קביעת תור דרך וואטסאפ. Groovy 70s retro dog grooming landing page.">
+<meta name="claude:search" content="דף נחיתה בעברית לסטודיו לטיפוח כלבים בסגנון רטרו של שנות השבעים: חום שוקולד, כתום, חרדל וורוד, שמש מסתובבת עם קרניים, קשתות פסים, כלב עם תסרוקת אפרו ומשקפי שמש. מחירון בכרטיסים מנוקבים, גלריה של עטיפות תקליטים עם תקליט שמסתובב, טיפים בקלטות, וקביעת תור בסגנון ג׳וקבוקס שמכין הודעת וואטסאפ. Groovy 70s retro dog grooming landing page with jukebox booking.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--br:#3b1f12;--br2:#2a150b;--or:#ff7a1a;--mu:#f2b705;--pk:#f59fc0;--pe:#fff3e0}
+:root{color-scheme:dark;--br:#3b1f12;--br2:#2a150b;--br3:#1a0d06;--or:#ff7a1a;--mu:#f2b705;--pk:#f59fc0;--pe:#fff3e0}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--br);color:var(--pe);font:17px/1.6 "Rubik",system-ui,sans-serif;overflow-x:clip}
 svg{display:block;max-width:100%}
 a{color:inherit}
 p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
 h1,h2,h3{font-family:"Suez One","Rubik",serif;font-weight:400;margin:0;line-height:1.05}
 .groovy{text-shadow:3px 3px 0 var(--mu),6px 6px 0 var(--or),9px 9px 0 var(--pk)}
 :focus-visible{outline:3px solid var(--mu);outline-offset:4px;border-radius:8px}
 .band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
 .wrap{max-width:1180px;margin-inline:auto}
-.pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--mu);color:var(--br);font-weight:800;font-size:18px;text-decoration:none;border:3px solid var(--br);box-shadow:5px 5px 0 var(--br2);transition:transform .15s,box-shadow .15s}
+.pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--mu);color:var(--br);font-weight:800;font-size:18px;text-decoration:none;border:3px solid var(--br);box-shadow:5px 5px 0 var(--br2);transition:transform .15s,box-shadow .15s;cursor:pointer;isolation:isolate}
+.pill::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(-60deg,var(--or) 0 14px,var(--pk) 14px 28px,var(--mu) 28px 42px);transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.9,.2,1)}
+.pill:hover::before{transform:translateX(0)}
 .pill:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--br2)}
+.pill:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--br2)}
 .pill svg{width:22px;height:22px}
 .tag{display:inline-block;padding:4px 14px;border-radius:999px;background:var(--pk);color:var(--br);font-weight:700;font-size:14px}
 .note{font-size:14px;opacity:.75}
+.sub{margin-top:14px;max-width:36em;opacity:.92}
+.plain{font-weight:700;text-underline-offset:5px}
+
+/* reveal system (hidden only when JS runs) */
+.js .rv{opacity:0;transform:translateY(46px) rotate(-1.5deg);transition:opacity .7s,transform .9s cubic-bezier(.2,1.3,.4,1);transition-delay:calc(var(--i,0)*90ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .rvw{opacity:0}
+.js .rvw.in{opacity:1;animation:wob 1s cubic-bezier(.2,1,.3,1) both}
+@keyframes wob{0%{transform:translateY(40px) skewX(-14deg) rotate(-4deg);opacity:0}55%{transform:translateY(-8px) skewX(6deg) rotate(1.5deg);opacity:1}78%{transform:skewX(-3deg)}100%{transform:none}}
 
 /* top */
-.back{display:block;text-align:center;background:var(--br2);color:var(--pe);font-size:14px;padding:10px;text-decoration:none;min-height:44px}
+.back{display:block;text-align:center;background:var(--br3);color:var(--pe);font-size:14px;padding:11px;text-decoration:none;min-height:44px}
 .back:hover{text-decoration:underline}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5vw,16px);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo b{font:400 34px/1 "Suez One",serif;color:var(--mu)}
 .logo small{display:block;font-size:13px;opacity:.8}
-.logo svg{width:46px;height:46px}
-header .pill{min-height:46px;padding:0 18px;font-size:16px}
+.logo svg{width:46px;height:46px;transition:transform .6s cubic-bezier(.2,1.5,.4,1)}
+.logo:hover svg{transform:rotate(200deg)}
+header nav{display:flex;gap:22px;font-weight:700;margin-inline-start:auto}
+header nav a{text-decoration:none;padding:8px 0;background:linear-gradient(var(--mu),var(--mu)) right bottom/0 3px no-repeat;transition:background-size .3s}
+header nav a:hover{background-size:100% 3px}
+header .pill{min-height:46px;padding:0 20px;font-size:16px}
+@media(max-width:900px){header nav{display:none}}
 
 /* hero */
 .hero{position:relative;text-align:center;padding:clamp(20px,4vw,48px) max(5vw,16px) 0;overflow:hidden}
-.hero h1{font-size:clamp(46px,8.5vw,112px);color:var(--pe);max-width:13em;margin:0 auto}
-.hero .lead{max-width:34em;margin:26px auto 0;font-size:clamp(17px,1.6vw,20px)}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px;align-items:center}
-.hero .ctas span{font-weight:700;direction:ltr}
-.stage{position:relative;max-width:900px;margin:30px auto 0}
-.seal{position:absolute;top:6%;left:2%;width:clamp(110px,16vw,170px);animation:spin 22s linear infinite}
+.h1{display:grid;font-size:clamp(46px,8.5vw,112px);max-width:13em;margin:18px auto 0;animation:wob 1.1s .15s cubic-bezier(.2,1,.3,1) both}
+.h1>span{grid-area:1/1}
+.h1 .t{position:relative;color:var(--pe)}
+.h1 .sh{transform:translate(var(--d),var(--d));animation:shOut .8s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(.9s + var(--k)*.12s)}
+@keyframes shOut{from{transform:translate(0,0)}}
+.hero .lead{max-width:34em;margin:26px auto 0;font-size:clamp(17px,1.6vw,20px);animation:fadeUp .8s 1s both}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px 22px;justify-content:center;margin-top:30px;align-items:center;animation:fadeUp .8s 1.15s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}}
+.stage{position:relative;max-width:980px;margin:34px auto 0}
+.stage>svg:first-child{overflow:visible}
+.seal{position:absolute;top:4%;left:1%;width:clamp(96px,15vw,170px);animation:spin 22s linear infinite,popIn .9s 1.6s cubic-bezier(.2,1.6,.4,1) backwards}
+@keyframes popIn{from{scale:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
+.raysIn{transform-origin:490px 480px;animation:raysIn 1.8s cubic-bezier(.15,.9,.2,1) both}
+@keyframes raysIn{from{transform:rotate(-150deg) scale(.15);opacity:0}}
+.rays{transform-origin:490px 480px;animation:spin 90s linear 1.8s infinite}
+.arc{transform-origin:490px 480px;animation:arcIn 1s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(.35s + var(--k)*.14s)}
+@keyframes arcIn{from{transform:scale(0)}}
+.dogin{transform-origin:490px 480px;animation:dogIn 1.1s 1.05s cubic-bezier(.25,1.5,.45,1) both}
+@keyframes dogIn{from{transform:translateY(260px)}}
+.bob{transform-origin:490px 480px;animation:bob2 .9s ease-in-out 2.2s infinite alternate}
+@keyframes bob2{from{transform:translateY(0) rotate(-1.2deg)}to{transform:translateY(-9px) rotate(1.2deg)}}
+.glint{animation:glint 4.5s ease-in-out 2.6s infinite}
+@keyframes glint{0%,62%{transform:translateX(0)}86%,100%{transform:translateX(150px)}}
+.daisy{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.twk{transform-box:fill-box;transform-origin:center;animation:twk 2.4s ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes twk{0%,100%{transform:scale(.4) rotate(0);opacity:.4}50%{transform:scale(1.1) rotate(45deg);opacity:1}}
 
+section,footer,.mqw{overflow-x:clip}
+.mqw{padding-block:4px}
 /* wavy */
-.wave{display:block;width:100%;height:clamp(40px,6vw,80px)}
+.wave{display:block;width:100%;height:clamp(40px,6vw,80px);overflow:hidden}
+.wv{animation:wv linear infinite}
+@keyframes wv{to{transform:translateX(-600px)}}
+
+/* marquee */
+.mq{background:var(--pk);color:var(--br);border-block:4px solid var(--br);transform:rotate(-2deg);margin:clamp(20px,3vw,40px) -20px;overflow:hidden;direction:ltr}
+.mq .tr{display:flex;width:max-content;animation:mq 34s linear infinite}
+.mq:hover .tr{animation-play-state:paused}
+.mq span{display:flex;align-items:center;gap:26px;padding:12px 13px;font:400 clamp(22px,2.6vw,32px)/1.2 "Suez One",serif;white-space:nowrap;direction:rtl}
+.mq svg{width:26px;height:26px;flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
 
 /* why */
 .why{background:var(--or);color:var(--br)}
 .why h2{font-size:clamp(40px,5.5vw,72px);text-align:center;margin-bottom:clamp(30px,4vw,56px)}
 .badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
-.badge{aspect-ratio:1;border-radius:50%;background:var(--pe);border:4px solid var(--br);box-shadow:8px 8px 0 var(--br);display:grid;place-content:center;text-align:center;padding:14%;max-width:340px;width:100%;margin:auto}
+.badge{position:relative;aspect-ratio:1;border-radius:50%;background:var(--pe);border:4px solid var(--br);box-shadow:8px 8px 0 var(--br);display:grid;place-content:center;text-align:center;padding:15%;max-width:340px;width:100%;margin:auto;transition:transform .5s cubic-bezier(.2,1.6,.4,1)}
+.badge:hover{transform:rotate(-8deg) scale(1.04)}
 .badge:nth-child(2){background:var(--mu)}.badge:nth-child(3){background:var(--pk)}
+.badge svg.ring{position:absolute;inset:5%;width:90%;height:90%;animation:spin 40s linear infinite;pointer-events:none}
 .badge b{font:400 clamp(24px,2.6vw,34px)/1.05 "Suez One",serif;display:block;margin-bottom:8px}
 .badge p{font-size:clamp(14px,1.3vw,16px);font-weight:500}
+.js .badge.rv{transform:scale(.4) rotate(-30deg)}
+.js .badge.rv.in{transform:none}
+.js .badge.rv.in:hover{transform:rotate(-8deg) scale(1.04)}
+.js .cs.rv.in:hover{transform:rotate(-1.5deg) translateY(-4px)}
+.js details.rv.in:hover{transform:translate(-2px,-2px)}
+.js .rv.in:hover{transition-delay:0s}
 @media(max-width:760px){.badges{grid-template-columns:minmax(0,1fr)}.badge{max-width:300px}}
 
 /* prices */
-.prices h2,.works h2,.ba h2,.faq h2{font-size:clamp(40px,5.5vw,72px)}
-.sub{margin-top:14px;max-width:34em;opacity:.9}
-.tickets{display:grid;gap:18px;margin-top:clamp(30px,4vw,52px)}
-.tk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);color:var(--br);border-radius:18px;
+.sec-h{font-size:clamp(40px,5.5vw,72px)}
+.tickets{display:grid;gap:22px;margin-top:clamp(30px,4vw,52px)}
+.tk{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);color:var(--br);border-radius:18px;transition:transform .35s cubic-bezier(.2,1.5,.4,1);
  -webkit-mask:radial-gradient(circle 14px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat,radial-gradient(circle 14px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat;
  mask:radial-gradient(circle 14px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat,radial-gradient(circle 14px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat}
-.tk>div{padding:22px clamp(20px,3vw,36px)}
-.tk .main{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.tk:hover{transform:rotate(-1deg) translateY(-4px)}
+.js .tk.rv:nth-child(odd){transform:translateX(80px) rotate(3deg)}
+.js .tk.rv:nth-child(even){transform:translateX(-80px) rotate(-3deg)}
+.js .tk.rv.in{transform:none}
+.js .tk.rv.in:hover{transform:rotate(-1deg) translateY(-4px)}
+.tk>div{padding:24px clamp(20px,3vw,36px)}
+.tk .main{display:flex;flex-direction:column;justify-content:center;gap:8px}
 .tk h3{font-size:clamp(28px,3vw,40px)}
 .tk .main p{font-size:16px;font-weight:500}
-.tk .main .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-.tk .main .row span{padding:3px 12px;border-radius:999px;background:var(--br);color:var(--pe);font-size:14px;font-weight:700}
-.tk .stub{border-inline-start:3px dashed var(--br);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:center;text-align:center}
+.tk ul{display:flex;gap:6px;flex-wrap:wrap;list-style:none;margin:4px 0 0;padding:0}
+.tk li{padding:3px 12px;border-radius:999px;border:2px solid var(--br);font-size:14px;font-weight:700}
+.tk li.d{background:var(--br);color:var(--pe)}
+.tk .stub{border-inline-start:3px dashed var(--br);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:center;text-align:center;align-content:center}
 .tk .stub small{display:block;font-size:13px;font-weight:700}
 .tk .stub b{font:400 clamp(28px,3vw,40px)/1 "Suez One",serif}
 .tk .stub b i{font-style:normal;font-size:.55em;margin-inline-start:2px}
+.tk .stub a{grid-column:1/-1;justify-self:center;margin-top:8px;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--br);color:var(--pe);font-weight:700;font-size:15px;text-decoration:none;transition:transform .2s}
+.tk .stub a:hover{transform:scale(1.06) rotate(-2deg)}
 .tk:nth-child(3n+1){background:var(--mu)}.tk:nth-child(3n+2){background:var(--pk)}.tk:nth-child(3n){background:var(--or)}
 @media(max-width:700px){.tk{grid-template-columns:minmax(0,1fr)}.tk .stub{border-inline-start:0;border-top:3px dashed var(--br)}}
 
+/* approach */
+.app{background:var(--mu);color:var(--br)}
+.app .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.app .studio{border:4px solid var(--br);border-radius:200px 200px 24px 24px;overflow:hidden;box-shadow:10px 10px 0 var(--br);background:var(--pe)}
+.road{position:relative;margin-top:clamp(40px,6vw,80px)}
+.road>svg{position:absolute;top:44px;right:6%;left:6%;width:88%;height:80px}
+.road path.ln{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s cubic-bezier(.4,0,.2,1)}
+.road.in path.ln{stroke-dashoffset:0}
+.stops{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0;text-align:center}
+.stops .ic{width:104px;height:104px;margin:0 auto 16px;border-radius:50%;background:var(--pe);border:4px solid var(--br);box-shadow:5px 5px 0 var(--br);display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.stops li:hover .ic{transform:rotate(12deg) scale(1.08)}
+.stops .ic svg{width:58px;height:58px}
+.stops b{display:block;font:400 26px/1.1 "Suez One",serif;margin-bottom:6px}
+.stops p{font-size:16px;max-width:16em;margin:auto}
+@media(max-width:820px){.app .top{grid-template-columns:minmax(0,1fr)}.road>svg{display:none}.stops{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* before after */
 .ba{background:var(--pk);color:var(--br)}
-.ba .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
-.ba .pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center}
-.ba figure{margin:0;border:4px solid var(--br);border-radius:24px;overflow:hidden;box-shadow:8px 8px 0 var(--br);background:var(--pe)}
-.ba figure svg{width:100%}
-.ba figcaption{background:var(--br);color:var(--pe);text-align:center;font:400 22px/1 "Suez One",serif;padding:12px}
-.ba .arr{width:44px}
+.ba .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .ba dl{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
 .ba dl div{background:var(--br);color:var(--pe);border-radius:999px;padding:8px 18px}
 .ba dt{display:inline;font-size:14px;opacity:.8}
 .ba dd{display:inline;margin:0 6px 0 0;font-weight:800}
+.cmp{position:relative;aspect-ratio:1;border:4px solid var(--br);border-radius:28px;overflow:hidden;box-shadow:10px 10px 0 var(--br);--x:50%;direction:ltr;user-select:none;touch-action:pan-y}
+.cmp .ly{position:absolute;inset:0}
+.cmp .ly svg{width:100%;height:100%}
+.cmp .af{background:repeating-conic-gradient(from 0deg at 50% 100%,var(--mu) 0 9deg,var(--pe) 9deg 18deg)}
+.cmp .bf{background:repeating-linear-gradient(180deg,#b79e7c 0 22px,#a48a68 22px 44px);clip-path:inset(0 0 0 var(--x))}
+.cmp .lb{position:absolute;top:16px;padding:6px 16px;border-radius:999px;font:400 20px/1.1 "Suez One",serif;border:3px solid var(--br)}
+.cmp .lb.a{left:16px;background:var(--mu)}.cmp .lb.b{right:16px;background:var(--br);color:var(--pe)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x);width:6px;margin-left:-3px;background:repeating-linear-gradient(180deg,var(--or) 0 12px,var(--pk) 12px 24px,var(--mu) 24px 36px);border-inline:2px solid var(--br);pointer-events:none}
+.cmp .kn{position:absolute;top:50%;left:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--mu);border:4px solid var(--br);display:grid;place-items:center;box-shadow:4px 4px 0 var(--br)}
+.cmp .kn svg{width:32px;height:32px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+.cmp input:focus-visible~.bar .kn{outline:3px solid var(--pe);outline-offset:3px}
 @media(max-width:820px){.ba .wrap{grid-template-columns:minmax(0,1fr)}}
 
-/* gallery */
-.albums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,30px);margin-top:clamp(30px,4vw,52px)}
-.al{margin:0}
-.al .cov{aspect-ratio:1;border-radius:6px;overflow:hidden;position:relative;box-shadow:0 0 0 4px var(--br2),10px 10px 0 var(--br2);display:flex;align-items:flex-end;justify-content:center;transition:transform .25s}
-.al:hover .cov{transform:rotate(-2deg) scale(1.02)}
-.al .cov svg{width:86%}
-.al .cov .disc{position:absolute;top:12px;left:12px;width:22%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#1a0d06 0 2px,#2a150b 2px 4px);display:grid;place-items:center}
-.al .cov .disc::after{content:"";width:34%;aspect-ratio:1;border-radius:50%;background:var(--mu)}
-.al figcaption{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding-top:16px;flex-wrap:wrap}
+/* gallery: record crate */
+.albums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px) clamp(14px,2.4vw,30px);margin-top:clamp(30px,4vw,52px)}
+.al{margin:0;cursor:pointer;outline:none}
+.crate{position:relative;aspect-ratio:1}
+.vin{position:absolute;inset:4%;transition:transform .7s cubic-bezier(.2,1.2,.3,1)}
+.rec{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle,var(--c) 0 17%,#120803 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#1a0d06 0 2px,#2b170c 2px 4px);box-shadow:0 0 0 3px #120803;animation:spin 2.2s linear infinite;animation-play-state:paused}
+.rec::after{content:"";position:absolute;top:50%;left:50%;width:4%;height:4%;margin:-2% 0 0 -2%;border-radius:50%;background:var(--br3)}
+.al:hover .vin,.al:focus-visible .vin,.al.on .vin{transform:translateX(-36%)}
+.al:hover .rec,.al:focus-visible .rec,.al.on .rec{animation-play-state:running}
+.cov{position:absolute;inset:0;border-radius:6px;overflow:hidden;box-shadow:0 0 0 4px var(--br2),10px 10px 0 var(--br2);display:flex;align-items:flex-end;justify-content:center;transition:transform .5s cubic-bezier(.2,1.4,.4,1)}
+.al:hover .cov,.al:focus-visible .cov,.al.on .cov{transform:translateX(8%) rotate(3deg)}
+.al:focus-visible .cov{box-shadow:0 0 0 4px var(--mu),10px 10px 0 var(--br2)}
+.cov svg{width:86%}
+.cov .side{position:absolute;top:10px;right:12px;font:400 15px/1 "Suez One",serif;background:var(--br);color:var(--mu);padding:5px 10px;border-radius:999px}
+.al figcaption{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding-top:18px;flex-wrap:wrap}
 .al figcaption b{font:400 26px/1 "Suez One",serif;color:var(--mu)}
 .al figcaption span{font-size:15px;opacity:.85}
 @media(max-width:820px){.albums{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -114,22 +207,122 @@ header .pill{min-height:46px;padding:0 18px;font-size:16px}
 .s5{background:repeating-linear-gradient(90deg,var(--br) 0 18px,var(--or) 18px 36px,var(--mu) 36px 54px)}
 .s6{background:repeating-radial-gradient(circle at 50% 50%,var(--pk) 0 16px,var(--mu) 16px 32px)}
 
+/* tips: cassettes */
+.tips{background:var(--or);color:var(--br)}
+.cass{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:clamp(30px,4vw,52px)}
+.cs{position:relative;background:var(--br);border-radius:22px;padding:18px 18px 74px;box-shadow:8px 8px 0 var(--br2);transition:transform .4s cubic-bezier(.2,1.5,.4,1)}
+.cs:hover{transform:rotate(-1.5deg) translateY(-4px)}
+.cs .lab{background:var(--pe);border-radius:10px;padding:16px 20px;border-top:12px solid var(--c)}
+.cs .lab b{display:block;font:400 clamp(22px,2.2vw,28px)/1.1 "Suez One",serif;margin-bottom:6px}
+.cs .lab p{font-size:16px}
+.cs .win2{position:absolute;bottom:16px;right:50%;transform:translateX(50%);width:58%;height:46px;border-radius:999px;background:var(--br3);display:flex;justify-content:space-between;align-items:center;padding:0 8px}
+.cs .reel{width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--pe) 0 20deg,transparent 20deg 120deg,var(--pe) 120deg 140deg,transparent 140deg 240deg,var(--pe) 240deg 260deg,transparent 260deg);border:6px solid var(--pe);animation:spin 3s linear infinite;animation-play-state:paused}
+.cs:hover .reel{animation-play-state:running}
+@media(max-width:700px){.cass{grid-template-columns:minmax(0,1fr)}}
+
+/* booking: jukebox */
+.book{background:var(--br)}
+.jb{position:relative;max-width:1180px;margin:auto;background:var(--br2);border:5px solid var(--mu);border-radius:min(46vw,420px) min(46vw,420px) 36px 36px;box-shadow:0 0 0 8px var(--br2),0 0 0 12px var(--or),0 0 0 16px var(--br2),0 0 0 20px var(--pk);padding:0 clamp(16px,3vw,40px) clamp(20px,3vw,40px);margin-top:20px}
+.jarcs{display:block;width:min(100%,640px);margin:0 auto;margin-top:-5px}
+.jarc{transform-origin:320px 330px}
+.jb.won .jarc{animation:pulse .5s ease-in-out 6 alternate;animation-delay:calc(var(--k)*.08s)}
+@keyframes pulse{to{transform:scale(1.06)}}
+.jtop{text-align:center;margin-top:-6px}
+.jtop h2{font-size:clamp(38px,5vw,66px);margin:12px 0 10px}
+.jtop p{opacity:.9;max-width:32em;margin:auto}
+.jbody{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(26px,4vw,44px);align-items:start}
+@media(max-width:900px){.jbody{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:0;margin:0 0 28px;padding:0}
+legend{font:400 26px/1 "Suez One",serif;color:var(--mu);margin-bottom:14px;padding:0}
+.pbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pbs.svc{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.pb{position:relative;display:grid;gap:2px;text-align:start;padding:14px 16px 14px 40px;min-height:64px;border-radius:16px;border:3px solid var(--br3);background:var(--c,var(--pe));color:var(--br);box-shadow:0 8px 0 var(--br3);cursor:pointer;transition:transform .12s,box-shadow .12s;font-weight:700;line-height:1.25}
+.pb small{font-weight:500;font-size:14px}
+.pb .pr{font:400 24px/1 "Suez One",serif;margin-top:4px}
+.pb::after{content:"";position:absolute;left:14px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--br2);box-shadow:inset 0 0 0 2px var(--br3);transition:background .2s,box-shadow .2s}
+.pb:hover{transform:translateY(2px);box-shadow:0 6px 0 var(--br3)}
+.pb[aria-pressed=true]{transform:translateY(7px);box-shadow:0 1px 0 var(--br3)}
+.pb[aria-pressed=true]::after{background:#ff3b1f;box-shadow:0 0 0 3px rgba(255,59,31,.35),0 0 14px 4px rgba(255,122,26,.8)}
+.flips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin;perspective:600px}
+.flips.times{flex-wrap:wrap;overflow:visible}
+.fl{position:relative;flex:none;scroll-snap-align:start;min-width:74px;min-height:52px;padding:8px 10px;border-radius:10px;border:2px solid #000;background:var(--br3);color:var(--mu);cursor:pointer;text-align:center;line-height:1.15;font-weight:700;transition:background .2s,color .2s}
+.fl::after{content:"";position:absolute;left:4px;right:4px;top:50%;height:1px;background:#000;opacity:.3;pointer-events:none}
+.fl[aria-pressed=true]::after{opacity:.12}
+.fl small{display:block;font-size:13px;font-weight:500;color:var(--pe);opacity:.8}
+.fl b{display:block;font:400 26px/1 "Suez One",serif;margin:3px 0}
+.fl.tm{font:400 22px/1 "Suez One",serif;min-width:92px}
+.fl:hover{background:#2c170b}
+.fl[aria-pressed=true]{background:var(--mu);color:var(--br)}
+.fl[aria-pressed=true] small{color:var(--br)}
+.fl.flip{animation:flip .5s cubic-bezier(.3,1.4,.5,1)}
+@keyframes flip{0%{transform:rotateX(0)}45%{transform:rotateX(-90deg)}100%{transform:rotateX(0)}}
+.fl:disabled{opacity:.35;cursor:not-allowed}
+.fl.tm small{font:500 12px/1 "Rubik",sans-serif;margin-top:3px}
+.tape{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tape label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.tape .w{grid-column:1/-1}
+.tape input,.tape textarea{width:100%;font-size:16px;font-weight:700;letter-spacing:.02em;padding:12px 16px;min-height:50px;border-radius:8px;border:0;background:linear-gradient(180deg,#1a0d06,#2b170c);color:var(--pe);box-shadow:inset 0 2px 0 rgba(255,255,255,.08),0 0 0 3px var(--or)}
+.tape input::placeholder,.tape textarea::placeholder{color:var(--pe);opacity:.4}
+.tape input:focus,.tape textarea:focus{outline:none;box-shadow:inset 0 2px 0 rgba(255,255,255,.08),0 0 0 3px var(--mu)}
+.tape textarea{min-height:90px;resize:vertical}
+@media(max-width:560px){.tape{grid-template-columns:minmax(0,1fr)}.pbs{grid-template-columns:minmax(0,1fr)}}
+.miss{animation:shake .45s;border-radius:16px;box-shadow:0 0 0 4px var(--pk)!important}
+fieldset.miss{padding:10px;margin-inline:-10px}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.disp{position:sticky;top:20px}
+.scr{position:relative;background:#120803;border:4px solid var(--mu);border-radius:22px;padding:22px;color:var(--mu);overflow:hidden}
+.scr::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 4px);pointer-events:none}
+.scr h3{font-size:24px;color:var(--pk)}
+.scr dl{margin:14px 0}
+.scr dl div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed rgba(242,183,5,.3)}
+.scr dt{color:var(--pe);opacity:.75}
+.scr dd{margin:0;font-weight:700;text-align:end}
+.scr .tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px}
+.scr .tot b{font:400 52px/1 "Suez One",serif;color:var(--mu);text-shadow:3px 3px 0 var(--or)}
+.mmsg{min-height:24px;margin:14px 0 4px;color:var(--pk);font-weight:700;text-align:center}
+.coin{display:flex;align-items:center;justify-content:center;gap:14px;min-height:72px;margin-top:6px;padding:10px 20px;border-radius:20px;background:var(--or);color:var(--br);border:4px solid var(--br3);box-shadow:0 8px 0 var(--br3);text-decoration:none;font:400 22px/1.1 "Suez One",serif;transition:transform .12s,box-shadow .12s}
+.coin:hover{transform:translateY(3px);box-shadow:0 5px 0 var(--br3)}
+.coin:active{transform:translateY(8px);box-shadow:0 0 0 var(--br3)}
+.coin.off{background:#8a5a3a}
+.coin .slot{position:relative;width:34px;height:52px;border-radius:10px;background:var(--br3);flex:none;overflow:hidden}
+.coin .slot::after{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:5px;margin-left:-2.5px;border-radius:3px;background:#000}
+.coin .cn{position:absolute;left:50%;top:-30px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--mu);border:3px solid #a87a00;z-index:1;transition:transform .5s cubic-bezier(.5,0,.75,0)}
+.coin:hover .cn{transform:translateY(46px)}
+.alt{display:block;text-align:center;margin-top:16px;font-weight:700;text-underline-offset:5px;min-height:44px;line-height:44px}
+.won-box{text-align:center}
+.tslot{position:relative;height:18px;border-radius:9px;background:#000;margin:0 10% -6px;z-index:2;box-shadow:0 0 0 4px var(--mu)}
+.tclip{overflow:hidden;margin:0 13%;padding-bottom:14px}
+.tix{background:var(--pe);color:var(--br);padding:26px 20px 20px;text-align:start;position:relative;transform:translateY(-102%);
+ -webkit-mask:radial-gradient(circle 8px at 50% 100%,#0000 97%,#000) 0 0/22px 100% repeat-x;mask:radial-gradient(circle 8px at 50% 100%,#0000 97%,#000) 50% 0/22px 100% repeat-x}
+.won .tix{animation:tixOut 1.6s .25s cubic-bezier(.3,.9,.3,1) forwards}
+@keyframes tixOut{0%{transform:translateY(-102%)}20%{transform:translateY(-80%)}35%{transform:translateY(-82%)}60%{transform:translateY(-35%)}70%{transform:translateY(-37%)}100%{transform:translateY(0)}}
+.tix h4{margin:0 0 8px;font:400 22px/1.1 "Suez One",serif;color:var(--or)}
+.tix p{font-size:15px;font-weight:500;padding:3px 0;border-bottom:1px dashed rgba(59,31,18,.25)}
+.tix .stamp{display:block;width:max-content;max-width:100%;margin:14px auto 6px;padding:6px 14px;border:3px solid #c2410c;border-radius:10px;color:#c2410c;font:400 18px/1.1 "Suez One",serif;transform:rotate(-8deg);opacity:0}
+.won .stamp{animation:stamp .5s 1.9s cubic-bezier(.3,1.8,.5,1) forwards}
+@keyframes stamp{from{transform:rotate(-8deg) scale(2.4);opacity:0}to{transform:rotate(-8deg) scale(1);opacity:1}}
+.won-box h3{font-size:clamp(30px,3vw,40px);margin-top:18px;color:var(--mu)}
+.won-box p.m{margin:10px auto 20px;max-width:24em}
+.cf{position:absolute;width:12px;height:12px;border-radius:50%;pointer-events:none;z-index:5;animation:cf 1.6s cubic-bezier(.1,.7,.3,1) forwards}
+@keyframes cf{from{transform:translate(0,0) scale(1)}to{transform:translate(var(--x),var(--y)) scale(.3) rotate(540deg);opacity:0}}
+
 /* faq */
 .faq{background:var(--mu);color:var(--br)}
 .faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
 @media(max-width:820px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
-details{background:var(--pe);border:3px solid var(--br);border-radius:22px;margin-bottom:12px;box-shadow:5px 5px 0 var(--br)}
+details{background:var(--pe);border:3px solid var(--br);border-radius:22px;margin-bottom:12px;box-shadow:5px 5px 0 var(--br);transition:transform .2s}
+details:hover{transform:translate(-2px,-2px)}
 summary{list-style:none;cursor:pointer;padding:16px 22px;font-weight:800;font-size:18px;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:400 30px/1 "Suez One",serif;color:var(--or);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
+summary::after{content:"+";font:400 30px/1 "Suez One",serif;color:var(--or);transition:transform .3s cubic-bezier(.2,1.6,.4,1)}
+details[open] summary::after{transform:rotate(225deg)}
 details p{padding:0 22px 18px}
 
 /* footer */
 footer{text-align:center}
 footer h2{font-size:clamp(48px,8vw,104px)}
-footer .pill{margin-top:34px;min-height:60px;font-size:20px;padding:0 34px}
-footer .num{margin-top:14px;font-weight:700;font-size:20px;direction:ltr}
+footer .ctas{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:center;align-items:center;margin-top:34px}
+footer .pill{min-height:60px;font-size:20px;padding:0 34px}
 .info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:760px;margin:52px auto 0;text-align:start}
 .info div{border:3px solid var(--mu);border-radius:24px;padding:22px 26px}
 .info h3{color:var(--mu);font-size:26px;margin-bottom:10px}
@@ -141,9 +334,15 @@ footer .num{margin-top:14px;font-weight:700;font-size:20px;direction:ltr}
 .wa{position:fixed;bottom:18px;left:18px;z-index:40;width:66px;height:66px;border-radius:50%;background:var(--mu);border:4px solid var(--br);box-shadow:5px 5px 0 var(--br2);display:grid;place-items:center;animation:bob 3s ease-in-out infinite}
 .wa svg{width:34px;height:34px}
 @keyframes bob{50%{transform:translateY(-6px) rotate(-6deg)}}
+.trails{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:60}
+.trail{position:absolute;top:0;left:0;opacity:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;pointer-events:none;z-index:60;will-change:transform}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
+ .js .rv,.js .rvw,.js .badge.rv,.js .tk.rv{opacity:1!important;transform:none!important}.road path.ln{stroke-dashoffset:0}.tix{transform:none}.tix .stamp{opacity:1}.trail{display:none}}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 <a class="back" href="../index.html">→ כל הסגנונות</a>
 
 <header>
@@ -151,134 +350,228 @@ footer .num{margin-top:14px;font-weight:700;font-size:20px;direction:ltr}
     <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#ff7a1a"/><circle cx="24" cy="24" r="16" fill="#f2b705"/><circle cx="24" cy="24" r="10" fill="#f59fc0"/><path d="M14 22h20v5H14z" fill="#3b1f12"/><path d="M16 27v8M20 27v9M24 27v9M28 27v9M32 27v8" stroke="#3b1f12" stroke-width="2.4" stroke-linecap="round"/></svg>
     <span><b>מסרק</b><small>סטודיו לטיפוח כלבים</small></span>
   </a>
-  <a class="pill" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">קביעת תור בוואטסאפ</a>
+  <nav aria-label="ניווט"><a href="#prices">המחירון</a><a href="#works">הלהיטים</a><a href="#tips">טיפים</a><a href="#faq">שאלות</a></nav>
+  <a class="pill" href="#booking">קביעת תור</a>
 </header>
 
 <section class="hero" id="top">
-  <span class="tag">סטודיו לטיפוח כלבים · תל אביב</span>
-  <h1 class="groovy" style="margin-top:18px">כלב אחד בכל פעם. בלי כלובים, בלי לחץ.</h1>
+  <span class="tag" style="animation:fadeUp .7s both">סטודיו לטיפוח כלבים · תל אביב</span>
+  <h1 class="h1"><span class="sh" aria-hidden="true" style="--d:9px;--k:2;color:var(--pk)">כלב אחד בכל פעם. בלי כלובים, בלי לחץ.</span><span class="sh" aria-hidden="true" style="--d:6px;--k:1;color:var(--or)">כלב אחד בכל פעם. בלי כלובים, בלי לחץ.</span><span class="sh" aria-hidden="true" style="--d:3px;--k:0;color:var(--mu)">כלב אחד בכל פעם. בלי כלובים, בלי לחץ.</span><span class="t">כלב אחד בכל פעם. בלי כלובים, בלי לחץ.</span></h1>
   <p class="lead">רחצה, תספורת ועיצוב פרווה בסטודיו שקט. הכלב שלכם מקבל את כל תשומת הלב, ואתם מקבלים תמונה בוואטסאפ כשהוא מוכן לאיסוף.</p>
   <div class="ctas">
-    <a class="pill" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.7A13 13 0 1 0 16 3z" fill="#3b1f12"/><path d="M11.5 9.5c.5-.4 1.4-.4 1.7.2l1.2 2.6c.2.5 0 1-.4 1.4l-.8.8c.8 1.8 2.3 3.3 4.2 4.2l.8-.8c.4-.4.9-.5 1.4-.3l2.6 1.2c.6.3.7 1.2.2 1.7-1.2 1.4-3 1.8-4.6 1.1a13.4 13.4 0 0 1-7.4-7.4c-.6-1.6-.2-3.4 1.1-4.7z" fill="#f2b705"/></svg>קביעת תור בוואטסאפ</a>
-    <span>050-000-0000</span>
+    <a class="pill" href="#booking">קביעת תור באתר
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+    <a class="plain" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">או בוואטסאפ: <span dir="ltr">050-000-0000</span></a>
   </div>
   <div class="stage" id="stage"></div>
 </section>
 
-<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
-  <path d="M0 20 Q150 0 300 20T600 20T900 20T1200 20V80H0z" fill="#f2b705"/>
-  <path d="M0 40 Q150 20 300 40T600 40T900 40T1200 40V80H0z" fill="#f59fc0"/>
-  <path d="M0 60 Q150 40 300 60T600 60T900 60T1200 60V80H0z" fill="#ff7a1a"/>
-</svg>
+<div id="w1"></div>
 
 <section class="band why" aria-labelledby="whyT" style="padding-top:clamp(30px,4vw,60px)">
   <div class="wrap">
-    <h2 id="whyT">למה אצלנו זה אחרת</h2>
-    <div class="badges">
-      <div class="badge"><b>כלב אחד בכל פעם</b><p>אין כלבים אחרים שנובחים מסביב ואין המתנה בכלוב. רק הוא והמספריים.</p></div>
-      <div class="badge"><b>מוצרים טבעיים</b><p>שמפו ומרכך על בסיס צמחי, ובקבוק נפרד לעור רגיש לפי בקשה.</p></div>
-      <div class="badge"><b>תמונה בוואטסאפ</b><p>הודעה כשמתחילים ותמונה כשמסיימים, כדי שתדעו בדיוק מתי לבוא.</p></div>
+    <h2 id="whyT" class="rvw">למה אצלנו זה אחרת</h2>
+    <div class="badges" id="badges">
+      <div class="badge rv" style="--i:0"><b>כלב אחד בכל פעם</b><p>אין כלבים אחרים שנובחים מסביב ואין המתנה בכלוב. רק הוא והמספריים.</p></div>
+      <div class="badge rv" style="--i:1"><b>מוצרים טבעיים</b><p>שמפו ומרכך על בסיס צמחי, ובקבוק נפרד לעור רגיש לפי בקשה.</p></div>
+      <div class="badge rv" style="--i:2"><b>תמונה בוואטסאפ</b><p>הודעה כשמתחילים ותמונה כשמסיימים, כדי שתדעו בדיוק מתי לבוא.</p></div>
     </div>
   </div>
 </section>
 
-<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#ff7a1a">
-  <path d="M0 30 Q150 60 300 30T600 30T900 30T1200 30V80H0z" fill="#f59fc0"/>
-  <path d="M0 50 Q150 80 300 50T600 50T900 50T1200 50V80H0z" fill="#3b1f12"/>
-</svg>
+<div id="w2"></div>
+<div class="mqw"><div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div></div>
 
-<section class="band prices" id="prices">
+<section class="band prices" id="prices" style="padding-top:clamp(30px,4vw,60px)">
   <div class="wrap">
-    <h2 class="groovy">המחירון</h2>
-    <p class="sub">המחיר תלוי בגודל הכלב: קטן עד 10 ק״ג, בינוני 10–25 ק״ג, גדול מעל 25 ק״ג. כל המחירים בשקלים.</p>
+    <h2 class="groovy sec-h rvw">המחירון</h2>
+    <p class="sub">המחיר תלוי בגודל הכלב: קטן עד 10 ק״ג, בינוני 10–25 ק״ג, גדול מעל 25 ק״ג. כל המחירים בשקלים. לחצו על כרטיס כדי לבחור אותו בקביעת התור.</p>
     <div class="tickets" id="tickets"></div>
   </div>
 </section>
 
-<section class="band ba" id="ba">
+<div id="w3"></div>
+
+<section class="band app" aria-labelledby="appT" style="padding-top:clamp(30px,4vw,60px)">
   <div class="wrap">
-    <div>
-      <h2>לפני ואחרי</h2>
-      <p class="sub">ביישון בן שלוש, אחרי שלושה חודשים בלי טיפוח. רחצה, התרת קשרים, תספורת מספריים מלאה ופפיון חדש.</p>
-      <dl><div><dt>זמן טיפול</dt><dd>שעתיים</dd></div><div><dt>קשרים שהותרו</dt><dd>כולם</dd></div></dl>
+    <div class="top">
+      <div>
+        <h2 id="appT" class="sec-h rvw">הסטודיו שלנו</h2>
+        <p class="sub">חדר אחד, אמבט מוגבה, מייבש שקט ומוזיקה טובה ברקע. בלי תור של כלבים, בלי רעש. ככה זה נראה כשמגיעים אלינו:</p>
+      </div>
+      <div class="studio rv" id="studio"></div>
     </div>
-    <div class="pair" id="pair"></div>
+    <div class="road" id="road">
+      <svg viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path class="ln" pathLength="1" d="M0 40C80 0 170 80 250 40S420 0 500 40S670 80 750 40S920 0 1000 40" fill="none" stroke="#3b1f12" stroke-width="5" stroke-linecap="round" stroke-dasharray="1"/></svg>
+      <ol class="stops" id="stops"></ol>
+    </div>
   </div>
 </section>
 
-<section class="band works" id="works">
+<div id="w4"></div>
+
+<section class="band ba" id="ba" style="padding-top:clamp(30px,4vw,60px)">
   <div class="wrap">
-    <h2 class="groovy">הלהיטים של השבוע</h2>
-    <p class="sub">כל כלב מקבל תספורת שמתאימה לגזע, לפרווה ולאופי שלו. איורים לדוגמה, באתר הסופי יוצגו כאן תמונות אמיתיות מהסטודיו.</p>
+    <div>
+      <h2 class="sec-h rvw">לפני ואחרי</h2>
+      <p class="sub">גררו את הידית. ביישון בן שלוש, אחרי שלושה חודשים בלי טיפוח: רחצה, התרת קשרים, תספורת מספריים מלאה ופפיון חדש.</p>
+      <dl><div><dt>זמן טיפול</dt><dd>שעתיים</dd></div><div><dt>קשרים שהותרו</dt><dd>כולם</dd></div><div><dt>מצב רוח</dt><dd>מעולה</dd></div></dl>
+    </div>
+    <div class="cmp rv" id="cmp">
+      <div class="ly af" id="cAf"></div>
+      <div class="ly bf" id="cBf"></div>
+      <span class="lb a">אחרי</span><span class="lb b">לפני</span>
+      <input type="range" id="cRange" min="0" max="100" value="50" aria-label="השוואה בין לפני לאחרי">
+      <div class="bar"><div class="kn"><svg viewBox="0 0 24 24" fill="none" stroke="#3b1f12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div></div>
+    </div>
+  </div>
+</section>
+
+<div id="w5"></div>
+
+<section class="band works" id="works" style="padding-top:clamp(30px,4vw,60px)">
+  <div class="wrap">
+    <h2 class="groovy sec-h rvw">הלהיטים של השבוע</h2>
+    <p class="sub">כל כלב מקבל תספורת שמתאימה לגזע, לפרווה ולאופי שלו. עברו עם העכבר או געו בעטיפה כדי לשמוע את התקליט. איורים לדוגמה, באתר הסופי יוצגו כאן תמונות אמיתיות מהסטודיו.</p>
     <div class="albums" id="albums"></div>
   </div>
 </section>
 
-<section class="band faq" id="faq">
+<div id="w6"></div>
+
+<section class="band tips" id="tips" style="padding-top:clamp(30px,4vw,60px)">
   <div class="wrap">
-    <h2>לפני שמגיעים</h2>
+    <h2 class="sec-h rvw">צד ב׳: טיפים לבית</h2>
+    <p class="sub">מה עושים בין טיפול לטיפול כדי שהפרווה תישאר יפה והתור הבא יהיה קצר ונעים.</p>
+    <div class="cass" id="cass"></div>
+  </div>
+</section>
+
+<div id="w7"></div>
+
+<section class="band book" id="booking" style="padding-top:clamp(30px,4vw,60px)">
+  <div class="jb" id="jb">
+    <svg class="jarcs" viewBox="0 0 640 240" aria-hidden="true" id="jarcs"></svg>
+    <div class="jtop">
+      <span class="tag">קביעת תור באתר</span>
+      <h2 class="groovy rvw">הג׳וקבוקס של מסרק</h2>
+      <p>בוחרים טיפול, יום ושעה, ולוחצים על המטבע. נפתחת הודעת וואטסאפ מוכנה עם כל הפרטים, שולחים אותה ואנחנו מאשרים. התשלום בסטודיו.</p>
+    </div>
+    <div class="jbody">
+      <div class="ctrl">
+        <fieldset id="gSize"><legend>גודל הכלב</legend><div class="pbs" id="sizes" role="group" aria-label="גודל הכלב"></div></fieldset>
+        <fieldset id="gSvc"><legend>טיפול</legend><div class="pbs svc" id="svcs" role="group" aria-label="טיפול"></div></fieldset>
+        <fieldset id="gDay"><legend>יום</legend><div class="flips" id="days" role="group" aria-label="יום"></div></fieldset>
+        <fieldset id="gTime"><legend>שעה</legend><div class="flips times" id="times" role="group" aria-label="שעה"></div></fieldset>
+        <fieldset><legend>פרטים</legend>
+          <div class="tape">
+            <label>שם הכלב<input type="text" id="fDog" autocomplete="off" placeholder="למשל: לולה"></label>
+            <label>גזע<input type="text" id="fBreed" autocomplete="off" placeholder="למשל: ביישון"></label>
+            <label id="lName">השם שלכם<input type="text" id="fName" autocomplete="name"></label>
+            <label id="lPhone">טלפון נייד<input type="tel" id="fPhone" autocomplete="tel" inputmode="tel" placeholder="050-0000000"></label>
+            <label class="w">משהו שחשוב שנדע?<textarea id="fNote" placeholder="רגיש באוזניים, פוחד מהמייבש, אלרגיה לשמפו מסוים…"></textarea></label>
+          </div>
+        </fieldset>
+      </div>
+      <aside class="disp" aria-live="polite">
+        <div id="pre">
+          <div class="scr"><h3>מה בחרתם</h3><dl id="sum"></dl><div class="tot"><span>סה״כ בסטודיו</span><b id="tot"></b></div></div>
+          <p class="mmsg" id="mmsg"></p>
+          <a class="coin off" id="go" href="https://wa.me/972500000000" target="_blank" rel="noopener"><span class="slot" aria-hidden="true"><i class="cn"></i></span><span>שליחת התור בוואטסאפ</span></a>
+          <a class="alt" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">או שלחו הודעה בוואטסאפ</a>
+        </div>
+        <div class="won-box" id="won" hidden>
+          <div class="tslot"></div>
+          <div class="tclip"><div class="tix" id="tix"></div></div>
+          <h3>כמעט סיימנו!</h3>
+          <p class="m">ההודעה מוכנה בוואטסאפ, רק לשלוח אותה ונאשר את התור.</p>
+          <button class="pill" type="button" id="again">קביעת תור נוסף</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div id="w8"></div>
+
+<section class="band faq" id="faq" style="padding-top:clamp(30px,4vw,60px)">
+  <div class="wrap">
+    <h2 class="sec-h rvw">לפני שמגיעים</h2>
     <div id="faqList"></div>
   </div>
 </section>
 
-<footer class="band">
+<div id="w9"></div>
+
+<footer class="band" style="padding-top:clamp(30px,4vw,60px)">
   <div class="wrap">
-    <h2 class="groovy">נתראה בסטודיו</h2>
-    <a class="pill" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">שלחו לנו הודעה וקבעו תור</a>
-    <p class="num">050-000-0000</p>
+    <h2 class="groovy rvw">נתראה בסטודיו</h2>
+    <div class="ctas">
+      <a class="pill" href="#booking">קביעת תור באתר</a>
+      <a class="plain" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">או שלחו הודעה בוואטסאפ: <span dir="ltr">050-000-0000</span></a>
+    </div>
     <div class="info">
-      <div><h3>שעות פתיחה</h3><ul><li><span>א׳–ה׳</span><span>08:30–19:00</span></li><li><span>ו׳</span><span>08:00–14:00</span></li><li><span>שבת</span><span>סגור</span></li></ul></div>
-      <div><h3>איפה אנחנו</h3><ul><li>רחוב העצמאות 12, תל אביב</li><li>חניה צמודה לסטודיו</li></ul></div>
+      <div class="rv"><h3>שעות פתיחה</h3><ul><li><span>א׳–ה׳</span><span>08:30–19:00</span></li><li><span>ו׳</span><span>08:00–14:00</span></li><li><span>שבת</span><span>סגור</span></li></ul></div>
+      <div class="rv" style="--i:1"><h3>איפה אנחנו</h3><ul><li>רחוב העצמאות 12, תל אביב</li><li>חניה צמודה לסטודיו</li></ul></div>
     </div>
     <div class="base"><span>© מסרק, סטודיו לטיפוח כלבים</span><span class="note">תוכן, מחירים ופרטי קשר לדוגמה</span></div>
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener" aria-label="קביעת תור בוואטסאפ"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.7A13 13 0 1 0 16 3z" fill="#3b1f12"/><path d="M11.5 9.5c.5-.4 1.4-.4 1.7.2l1.2 2.6c.2.5 0 1-.4 1.4l-.8.8c.8 1.8 2.3 3.3 4.2 4.2l.8-.8c.4-.4.9-.5 1.4-.3l2.6 1.2c.6.3.7 1.2.2 1.7-1.2 1.4-3 1.8-4.6 1.1a13.4 13.4 0 0 1-7.4-7.4c-.6-1.6-.2-3.4 1.1-4.7z" fill="#f2b705"/></svg></a>
+<a class="wa" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener" aria-label="שליחת הודעה בוואטסאפ"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.7A13 13 0 1 0 16 3z" fill="#3b1f12"/><path d="M11.5 9.5c.5-.4 1.4-.4 1.7.2l1.2 2.6c.2.5 0 1-.4 1.4l-.8.8c.8 1.8 2.3 3.3 4.2 4.2l.8-.8c.4-.4.9-.5 1.4-.3l2.6 1.2c.6.3.7 1.2.2 1.7-1.2 1.4-3 1.8-4.6 1.1a13.4 13.4 0 0 1-7.4-7.4c-.6-1.6-.2-3.4 1.1-4.7z" fill="#f2b705"/></svg></a>
 
 <script>
 {
-const BR='#3b1f12',OR='#ff7a1a',MU='#f2b705',PK='#f59fc0',PE='#fff3e0';
+const BR='#3b1f12',BR2='#2a150b',OR='#ff7a1a',MU='#f2b705',PK='#f59fc0',PE='#fff3e0';
+const WA='https://wa.me/972500000000';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let n=0;
 const $=id=>document.getElementById(id);
 
-/* chunky outlined retro dog with halftone shading */
+/* ---------- chunky outlined retro dog ---------- */
 function dog(o){
   const id='g'+(n++),f=o.fur,h=o.hair||f,s=o.shade;
   const ST=`stroke="${BR}" stroke-width="4" stroke-linejoin="round"`;
   const cl=(a,fill,st)=>a.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${st?ST:''}/>`).join('');
   let afro='';
   if(o.afro){const a=[];const R=o.messy?74:68;for(let t=0;t<360;t+=o.messy?24:30){const r=t*Math.PI/180;a.push([+(100+R*Math.cos(r)).toFixed(1),+(96+R*.86*Math.sin(r)).toFixed(1),o.messy?(t%48?26:20):24])}
-    a.push([100,96,62]);afro=cl(a,h,1)+cl(a,h,0);}
+    a.push([100,96,62]);afro=cl(a,h,1)+cl(a,h,0);
+    if(!o.messy)afro+=`<path d="M58 58q6-8 12 0M118 40q6-8 12 0M82 30q6-8 12 0M150 72q6-8 12 0M38 96q6-8 12 0M146 104q6-8 12 0M62 34q6-8 12 0" stroke="${s}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"/>`;}
   let ears='';
   if(o.ear==='flop')ears=`<path d="M52 86q-26 10-24 58q2 24 22 22q14-2 16-30z" fill="${s}" ${ST}/><path d="M148 86q26 10 24 58q-2 24-22 22q-14-2-16-30z" fill="${s}" ${ST}/>`;
   if(o.ear==='up')ears=`<path d="M58 84 60 26q4-8 12-2l28 40z" fill="${f}" ${ST}/><path d="M142 84 140 26q-4-8-12-2l-28 40z" fill="${f}" ${ST}/><path d="M66 70 68 40l16 22z" fill="${PK}"/><path d="M134 70 132 40l-16 22z" fill="${PK}"/>`;
   const face=`<ellipse cx="100" cy="116" rx="50" ry="46" fill="${f}" ${ST}/>`;
-  const ht=`<pattern id="h${id}" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.9" fill="${s}"/></pattern><clipPath id="c${id}"><ellipse cx="100" cy="116" rx="48" ry="44"/></clipPath>`;
+  const defs=`<pattern id="h${id}" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.9" fill="${s}"/></pattern><clipPath id="c${id}"><ellipse cx="100" cy="116" rx="48" ry="44"/></clipPath><clipPath id="l${id}"><circle cx="80" cy="108" r="15"/><circle cx="120" cy="108" r="15"/></clipPath>`;
   const shade=`<g clip-path="url(#c${id})"><circle cx="146" cy="152" r="52" fill="url(#h${id})"/></g>`;
-  const eyes=o.shades?`<g><circle cx="80" cy="108" r="17" fill="${BR}"/><circle cx="120" cy="108" r="17" fill="${BR}"/><path d="M97 106h6" stroke="${BR}" stroke-width="5"/><path d="M70 100a12 12 0 0 1 10-6" stroke="${o.lens||PK}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M110 100a12 12 0 0 1 10-6" stroke="${o.lens||PK}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M63 104 50 98M137 104l13-6" stroke="${BR}" stroke-width="4" stroke-linecap="round"/></g>`
+  const eyes=o.shades?`<g><circle cx="80" cy="108" r="17" fill="${BR}"/><circle cx="120" cy="108" r="17" fill="${BR}"/><path d="M97 106h6" stroke="${BR}" stroke-width="5"/><path d="M70 100a12 12 0 0 1 10-6" stroke="${o.lens||PK}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M110 100a12 12 0 0 1 10-6" stroke="${o.lens||PK}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M63 104 50 98M137 104l13-6" stroke="${BR}" stroke-width="4" stroke-linecap="round"/><g clip-path="url(#l${id})"><path class="glint" d="M34 84h12l-22 52H12z" fill="#fff" opacity=".75"/></g></g>`
     :o.messy?`<path d="M70 104q10 6 20 0M110 104q10 6 20 0" stroke="${BR}" stroke-width="4" fill="none" stroke-linecap="round"/>`
-    :`<circle cx="81" cy="106" r="7" fill="${BR}"/><circle cx="119" cy="106" r="7" fill="${BR}"/><circle cx="83" cy="104" r="2.2" fill="${PE}"/><circle cx="121" cy="104" r="2.2" fill="${PE}"/>`;
-  const fringe=o.messy?cl([[78,100,16],[100,94,16],[122,100,16]],h,1)+cl([[78,100,16],[100,94,16],[122,100,16]],h,0):'';
+    :`<circle cx="81" cy="106" r="7" fill="${BR}"/><circle cx="119" cy="106" r="7" fill="${BR}"/><circle cx="83" cy="104" r="2.2" fill="${PE}"/><circle cx="121" cy="104" r="2.2" fill="${PE}"/><ellipse cx="68" cy="124" rx="7" ry="4" fill="${PK}" opacity=".7"/><ellipse cx="132" cy="124" rx="7" ry="4" fill="${PK}" opacity=".7"/>`;
+  const fr=[[78,100,16],[100,94,16],[122,100,16]];
+  const fringe=o.messy?cl(fr,h,1)+cl(fr,h,0):'';
   const snout=`<ellipse cx="100" cy="136" rx="25" ry="18" fill="${o.mz||PE}" ${ST}/>${o.beard?`<path d="M74 138q26 44 52 0q-4 32-26 34q-22-2-26-34z" fill="${o.beard}" ${ST}/>`:''}
-    <path d="M90 126h20q0 9-10 11q-10-2-10-11z" fill="${BR}"/>
+    <path d="M90 126h20q0 9-10 11q-10-2-10-11z" fill="${BR}"/><ellipse cx="96" cy="128" rx="3" ry="1.6" fill="${PE}" opacity=".6"/>
     ${o.messy?`<path d="M90 150q10-5 20 0" stroke="${BR}" stroke-width="4" fill="none" stroke-linecap="round"/>`:`<path d="M100 137v6M88 144q12 10 24 0" stroke="${BR}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M95 148q5 14 10 0z" fill="${PK}" ${ST}/>`}`;
-  const body=`<path d="M38 204q6-46 62-50q56 4 62 50z" fill="${o.afro?h:f}" ${ST}/><path d="M64 160q36 14 72 0l4 12q-40 16-80 0z" fill="${o.collar||OR}" ${ST}/><circle cx="100" cy="178" r="8" fill="${MU}" ${ST}/>`;
-  const mud=o.messy?`<g fill="${BR}" opacity=".35"><circle cx="58" cy="70" r="7"/><circle cx="140" cy="52" r="6"/><circle cx="150" cy="120" r="8"/><circle cx="60" cy="190" r="7"/></g>`:'';
+  const body=`<path d="M38 204q6-46 62-50q56 4 62 50z" fill="${o.afro?h:f}" ${ST}/><path d="M64 160q36 14 72 0l4 12q-40 16-80 0z" fill="${o.collar||OR}" ${ST}/>${o.medal?`<g><circle cx="100" cy="184" r="13" fill="${MU}" ${ST}/><circle cx="100" cy="184" r="7" fill="none" stroke="${BR}" stroke-width="2.5"/><path d="M100 177v14M100 184l-5 5M100 184l5 5" stroke="${BR}" stroke-width="2.5" stroke-linecap="round"/></g>`:`<circle cx="100" cy="178" r="8" fill="${MU}" ${ST}/>`}`;
+  const mud=o.messy?`<g fill="${BR}" opacity=".35"><circle cx="58" cy="70" r="7"/><circle cx="140" cy="52" r="6"/><circle cx="150" cy="120" r="8"/><circle cx="60" cy="190" r="7"/></g><g stroke="${s}" stroke-width="3" fill="none" stroke-linecap="round"><path d="M28 80q-12-4-16 8M172 70q12-6 18 4M30 130q-14 4-14 16M170 140q14 0 18 12M90 14q-2-12 8-16M120 18q8-10 16-6"/></g>`:'';
   const bow=o.bow?`<g transform="translate(138 48) rotate(-14)"><path d="M0 0-20-13-18 13z" fill="${o.bow}" ${ST}/><path d="M0 0 20-13 18 13z" fill="${o.bow}" ${ST}/><circle r="6" fill="${o.bow}" ${ST}/></g>`:'';
-  return `<svg viewBox="0 0 200 204" role="img" aria-label="${o.label||'איור של כלב'}"><defs>${ht}</defs>${body}${afro}${ears}${face}${shade}${snout}${eyes}${fringe}${mud}${bow}</svg>`;
+  return `<svg viewBox="-4 -4 208 212" role="img" aria-label="${o.label||'איור של כלב'}"><defs>${defs}</defs>${body}${afro}${ears}${face}${shade}${snout}${eyes}${fringe}${mud}${bow}</svg>`;
 }
 const inner=s=>s.replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'');
+const daisy=(cx,cy,r,c)=>`<g class="daisy">${Array.from({length:8},(_,i)=>`<ellipse cx="${cx}" cy="${cy-r*.62}" rx="${r*.28}" ry="${r*.46}" transform="rotate(${i*45} ${cx} ${cy})" fill="${PE}" stroke="${BR}" stroke-width="3"/>`).join('')}<circle cx="${cx}" cy="${cy}" r="${r*.32}" fill="${c}" stroke="${BR}" stroke-width="3"/></g>`;
+const spark=(x,y,s,c,d)=>`<path class="twk" style="--dl:${d}s" d="M${x} ${y-s}Q${x} ${y} ${x+s} ${y}Q${x} ${y} ${x} ${y+s}Q${x} ${y} ${x-s} ${y}Q${x} ${y} ${x} ${y-s}z" fill="${c}"/>`;
 
-/* hero stage: sunburst + rainbow arcs + groovy dog + seal */
+/* ---------- hero stage ---------- */
 {
-  const rays=Array.from({length:18},(_,i)=>{const a1=(180+i*10)*Math.PI/180,a2=(180+i*10+5)*Math.PI/180,R=700;return `<path d="M450 470L${450+R*Math.cos(a1)} ${470+R*Math.sin(a1)}L${450+R*Math.cos(a2)} ${470+R*Math.sin(a2)}z" fill="${i%2?OR:MU}" opacity=".9"/>`}).join('');
-  const arcs=[[330,PK],[290,OR],[250,MU],[210,PE]].map(([r,c])=>`<path d="M${450-r} 470a${r} ${r} 0 0 1 ${2*r} 0z" fill="${c}" stroke="${BR}" stroke-width="5"/>`).join('');
-  $('stage').innerHTML=`<svg viewBox="0 0 900 470" role="img" aria-label="כלב עם תסרוקת אפרו ומשקפי שמש עגולים יושב מול שמש שוקעת וקשת פסים">
-    <defs><clipPath id="hc"><rect width="900" height="470"/></clipPath></defs>
-    <g clip-path="url(#hc)">${rays}</g>${arcs}
-    <circle cx="450" cy="470" r="168" fill="${BR}"/>
-    <g transform="translate(290 118) scale(1.6)">${inner(dog({fur:'#f4c28a',hair:'#c8652a',shade:'#8a3d14',afro:1,shades:1,ear:'none',collar:PK,label:''}))}</g>
+  const CX=490,CY=480;
+  const rays=Array.from({length:36},(_,i)=>{const a1=i*10*Math.PI/180,a2=(i*10+5)*Math.PI/180,R=820;return `<path d="M${CX} ${CY}L${(CX+R*Math.cos(a1)).toFixed(1)} ${(CY+R*Math.sin(a1)).toFixed(1)}L${(CX+R*Math.cos(a2)).toFixed(1)} ${(CY+R*Math.sin(a2)).toFixed(1)}z" fill="${i%2?OR:MU}"/>`}).join('');
+  const arcs=[[350,PK],[306,OR],[262,MU],[218,PE]].map(([r,c],i)=>`<path class="arc" style="--k:${3-i}" d="M${CX-r} ${CY}a${r} ${r} 0 0 1 ${2*r} 0z" fill="${c}" stroke="${BR}" stroke-width="5"/>`).join('');
+  $('stage').innerHTML=`<svg viewBox="0 0 980 480" role="img" aria-label="כלב עם תסרוקת אפרו ומשקפי שמש עגולים, מול שמש שוקעת עם קרניים וקשת פסים ופרחים">
+    <defs><clipPath id="hc"><rect width="980" height="480"/></clipPath></defs>
+    <g clip-path="url(#hc)"><g class="raysIn"><g class="rays">${rays}</g></g></g>${arcs}
+    <path class="arc" style="--k:4" d="M${CX-176} ${CY}a176 176 0 0 1 352 0z" fill="${BR}"/>
+    ${daisy(120,380,46,OR)}${daisy(870,400,38,PK)}${daisy(70,250,26,MU)}
+    ${spark(220,120,16,PE,0)}${spark(780,150,20,PE,.8)}${spark(900,260,12,PE,1.4)}${spark(330,60,10,PE,.4)}${spark(640,50,12,PE,1.1)}
+    <g class="dogin"><g class="bob"><g transform="translate(316 120) scale(1.72)">${inner(dog({fur:'#f4c28a',hair:'#c8652a',shade:'#8a3d14',afro:1,shades:1,ear:'none',collar:PK,medal:1}))}</g></g></g>
   </svg>
   <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
     <defs><path id="cp" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
@@ -289,42 +582,233 @@ const inner=s=>s.replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'');
   </svg>`;
 }
 
-/* tickets */
+/* ---------- animated wavy dividers ---------- */
+function wave(layers,bg){
+  const p=(y,a)=>{let d=`M0 ${y}`;for(let x=0;x<2400;x+=300)d+=` Q${x+75} ${y-a} ${x+150} ${y} T${x+300} ${y}`;return d+' V80H0z'};
+  return `<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:${bg}">${layers.map(([y,a,c,d],i)=>`<path class="wv" style="animation-duration:${d}s${i%2?';animation-direction:reverse':''}" d="${p(y,a)}" fill="${c}"/>`).join('')}</svg>`;
+}
+const W={w1:[[[22,14,MU,14],[42,14,PK,11],[60,12,OR,9]],BR],w2:[[[30,16,PK,12],[52,14,BR,9]],OR],w3:[[[28,14,OR,13],[50,14,MU,10]],BR],w4:[[[30,16,OR,12],[52,14,PK,9]],MU],
+  w5:[[[28,14,MU,13],[50,14,BR,10]],PK],w6:[[[30,14,PK,12],[52,14,OR,10]],BR],w7:[[[28,14,MU,13],[50,14,BR,10]],OR],w8:[[[30,14,PK,12],[52,14,MU,10]],BR],w9:[[[30,14,OR,12],[52,14,BR,10]],MU]};
+for(const k in W)$(k).outerHTML=wave(...W[k]);
+
+/* ---------- marquee ---------- */
+{
+  const star=`<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 0Q13 13 26 13Q13 13 13 26Q13 13 0 13Q13 13 13 0z" fill="${OR}"/></svg>`;
+  const words=['רחצה וייבוש','תספורת מלאה','עיצוב מספריים','טיפוח לגורים','ציפורניים ואוזניים','כלב אחד בכל פעם','מוצרים טבעיים'];
+  const half=`<span>${words.map(w=>`${w}${star}`).join('')}</span>`;
+  $('mq').innerHTML=half+half;
+}
+
+/* ---------- badges rings ---------- */
+document.querySelectorAll('.badge').forEach((b,i)=>{
+  b.insertAdjacentHTML('afterbegin',`<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="none" stroke="${BR}" stroke-width="1.6" stroke-dasharray="2 4"/></svg>`);
+});
+
+/* ---------- data ---------- */
+const SZ=[{n:'קטן',d:'עד 10 ק״ג'},{n:'בינוני',d:'10–25 ק״ג'},{n:'גדול',d:'מעל 25 ק״ג'}];
 const SVC=[
-  ['רחצה וייבוש','שמפו טבעי, מרכך, ייבוש בפן וסירוק מלא','שעה עד שעה וחצי',[120,150,190]],
-  ['תספורת מלאה','רחצה, תספורת במכונה ובמספריים, ציפורניים ואוזניים','שעה וחצי עד שעתיים וחצי',[220,280,350]],
-  ['עיצוב מספריים','עבודת יד מלאה לפודל, ביישון ודודל','שעתיים עד שלוש',[300,380,460]],
-  ['טיפוח ראשון לגור','היכרות רגועה עם המים, המייבש והמספריים','45 דקות עד שעה',[140,140,160]],
-  ['ציפורניים ואוזניים','גזיזה, שיוף וניקוי אוזניים','20 עד 25 דקות',[60,60,70]]
+  {n:'רחצה וייבוש',t:'שמפו טבעי, מרכך, ייבוש בפן וסירוק מלא',inc:['שמפו טבעי','מרכך','ייבוש בפן','סירוק','בושם עדין'],p:[120,150,190],m:[60,75,90]},
+  {n:'תספורת מלאה',t:'רחצה, תספורת במכונה ובמספריים, ציפורניים ואוזניים',inc:['כל מה שברחצה','תספורת','ציפורניים','ניקוי אוזניים','פפיון'],p:[220,280,350],m:[90,120,150]},
+  {n:'עיצוב מספריים',t:'עבודת יד מלאה לפודל, ביישון ודודל',inc:['כל מה שבתספורת','עיצוב ידני מלא','עיצוב פנים וזנב'],p:[300,380,460],m:[120,150,180]},
+  {n:'טיפוח ראשון לגור',t:'היכרות רגועה עם המים, המייבש והמספריים',inc:['היכרות','רחצה קצרה','גזיזת ציפורניים','הרבה חטיפים'],p:[140,140,160],m:[45,45,60]},
+  {n:'ציפורניים ואוזניים',t:'גזיזה, שיוף וניקוי אוזניים',inc:['גזיזה','שיוף','ניקוי אוזניים'],p:[60,60,70],m:[20,20,25]}
 ];
-const SZ=['קטן','בינוני','גדול'];
-$('tickets').innerHTML=SVC.map(([n,t,d,p])=>`<article class="tk"><div class="main"><h3>${n}</h3><p>${t}</p><div class="row"><span>${d}</span></div></div>
-  <div class="stub">${p.map((v,i)=>`<div><small>${SZ[i]}</small><b>${v}<i>₪</i></b></div>`).join('')}</div></article>`).join('');
+const dur=m=>m<60?`${m} דק׳`:m===60?'שעה':m===120?'שעתיים':m===180?'3 שעות':m%60?`${Math.floor(m/60)}:${String(m%60).padStart(2,'0')} שע׳`:`${m/60} שע׳`;
+const range=s=>`${dur(s.m[0])} עד ${dur(s.m[2])}`;
+const S={size:1,svc:1,day:null,time:null};
 
-/* before / after */
-const arrow=`<svg class="arr" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="${MU}" stroke="${BR}" stroke-width="3"/><path d="M28 22H14M19 16l-6 6 6 6" stroke="${BR}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-$('pair').innerHTML=`<figure>${dog({fur:'#d9c7a8',hair:'#b9a483',shade:'#7d6a4c',afro:1,messy:1,ear:'none',collar:'#9a8a70',label:'לפני: ביישון עם פרווה סבוכה'})}<figcaption>לפני</figcaption></figure>${arrow}
-  <figure>${dog({fur:'#ffffff',hair:'#fff8ee',shade:'#e0b98f',afro:1,ear:'none',bow:OR,collar:PK,label:'אחרי: ביישון מסורק עם פפיון'})}<figcaption>אחרי</figcaption></figure>`;
+$('tickets').innerHTML=SVC.map((s,i)=>`<article class="tk rv"><div class="main"><h3>${s.n}</h3><p>${s.t}</p><ul><li class="d">${range(s)}</li>${s.inc.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+  <div class="stub">${s.p.map((v,j)=>`<div><small>${SZ[j].n}</small><b>${v}<i>₪</i></b></div>`).join('')}<a href="#booking" data-pick="${i}">לבחור בכרטיס הזה</a></div></article>`).join('');
 
-/* albums */
+/* ---------- studio scene ---------- */
+$('studio').innerHTML=`<svg viewBox="0 0 400 300" role="img" aria-label="הסטודיו: אמבט מוגבה עם קצף, כלב קטן בתוכו, מייבש שיער רטרו, מדף עם בקבוקים ומקלט תקליטים">
+  <rect width="400" height="300" fill="${PE}"/>
+  <g>${Array.from({length:9},(_,i)=>`<rect x="${i*46}" y="0" width="23" height="200" fill="${i%3===0?PK:i%3===1?MU:OR}" opacity=".35"/>`).join('')}</g>
+  <rect y="200" width="400" height="100" fill="${OR}"/><path d="M0 200h400" stroke="${BR}" stroke-width="4"/>
+  ${Array.from({length:10},(_,i)=>`<path d="M${i*44} 300l22-100" stroke="${BR}" stroke-width="2" opacity=".25"/>`).join('')}
+  <rect x="24" y="52" width="110" height="10" rx="3" fill="${BR}"/>
+  <rect x="34" y="20" width="18" height="32" rx="5" fill="${PK}" stroke="${BR}" stroke-width="3"/><rect x="58" y="12" width="20" height="40" rx="5" fill="${MU}" stroke="${BR}" stroke-width="3"/><rect x="84" y="26" width="16" height="26" rx="5" fill="${OR}" stroke="${BR}" stroke-width="3"/><circle cx="116" cy="40" r="12" fill="${PE}" stroke="${BR}" stroke-width="3"/>
+  <g><path d="M300 40q60 0 60 52v16h-120v-16q0-52 60-52z" fill="${MU}" stroke="${BR}" stroke-width="4"/><path d="M252 96h96" stroke="${BR}" stroke-width="3" opacity=".4"/><rect x="292" y="108" width="16" height="70" fill="${BR}"/><path d="M262 200h76l-10-22h-56z" fill="${BR}"/></g>
+  <g transform="translate(250 214)"><rect width="100" height="56" rx="10" fill="${BR}"/><circle cx="34" cy="28" r="20" fill="#120803"/><circle cx="34" cy="28" r="6" fill="${PK}"/><rect x="62" y="12" width="28" height="8" rx="3" fill="${MU}"/><rect x="62" y="28" width="28" height="8" rx="3" fill="${OR}"/></g>
+  <g transform="translate(46 108)">
+    <g transform="translate(34 -40) scale(.62)">${inner(dog({fur:'#ffffff',hair:'#fff8ee',shade:'#e0b98f',afro:1,ear:'none',bow:PK,collar:MU}))}</g>
+    <path d="M0 60h180v20q0 52-56 52H56Q0 132 0 80z" fill="${PE}" stroke="${BR}" stroke-width="4"/><path d="M-6 56h192" stroke="${BR}" stroke-width="8" stroke-linecap="round"/>
+    ${[[14,48,16],[40,42,20],[70,46,16],[118,44,18],[150,46,16],[168,40,10]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${BR}" stroke-width="3"/>`).join('')}
+    <path d="M30 132l-8 26M150 132l8 26" stroke="${BR}" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  ${spark(210,40,12,OR,.3)}${spark(370,150,10,PK,1)}
+</svg>`;
+
+/* ---------- approach stops ---------- */
+const IC={
+  cal:`<svg viewBox="0 0 60 60"><rect x="8" y="12" width="44" height="40" rx="6" fill="${MU}" stroke="${BR}" stroke-width="4"/><path d="M8 24h44" stroke="${BR}" stroke-width="4"/><path d="M20 6v12M40 6v12" stroke="${BR}" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="38" r="6" fill="${OR}" stroke="${BR}" stroke-width="3"/></svg>`,
+  hand:`<svg viewBox="0 0 60 60"><path d="M30 50S8 37 8 22a11 11 0 0 1 22-3 11 11 0 0 1 22 3c0 15-22 28-22 28z" fill="${PK}" stroke="${BR}" stroke-width="4" stroke-linejoin="round"/></svg>`,
+  tub:`<svg viewBox="0 0 60 60"><path d="M6 30h48v6q0 14-14 14H20Q6 50 6 36z" fill="${PE}" stroke="${BR}" stroke-width="4"/><circle cx="18" cy="24" r="6" fill="#fff" stroke="${BR}" stroke-width="3"/><circle cx="30" cy="20" r="8" fill="#fff" stroke="${BR}" stroke-width="3"/><circle cx="42" cy="24" r="6" fill="#fff" stroke="${BR}" stroke-width="3"/></svg>`,
+  cam:`<svg viewBox="0 0 60 60"><rect x="6" y="18" width="48" height="32" rx="6" fill="${OR}" stroke="${BR}" stroke-width="4"/><path d="M20 18l4-8h12l4 8" fill="${OR}" stroke="${BR}" stroke-width="4" stroke-linejoin="round"/><circle cx="30" cy="34" r="9" fill="${PE}" stroke="${BR}" stroke-width="4"/></svg>`
+};
+$('stops').innerHTML=[['cal','קובעים תור','בוחרים טיפול, יום ושעה כאן באתר. לוקח פחות מדקה.'],['hand','חמש דקות היכרות','מספרים לנו על הכלב ומה חשוב לכם בתספורת.'],['tub','הוא אצלנו, לבד','טיפול רגוע בלי כלבים נוספים. אתם הולכים לקפה.'],['cam','תמונה ואיסוף','שולחים תמונה בוואטסאפ ואתם באים לאסוף.']]
+  .map(([k,b,p],i)=>`<li class="rv" style="--i:${i+1}"><div class="ic" aria-hidden="true">${IC[k]}</div><b>${b}</b><p>${p}</p></li>`).join('');
+
+/* ---------- before / after ---------- */
+$('cAf').innerHTML=dog({fur:'#ffffff',hair:'#fff8ee',shade:'#e0b98f',afro:1,ear:'none',bow:OR,collar:PK,label:'אחרי: ביישון מסורק עם פפיון'});
+$('cBf').innerHTML=dog({fur:'#d9c7a8',hair:'#b9a483',shade:'#7d6a4c',afro:1,messy:1,ear:'none',collar:'#9a8a70',label:'לפני: ביישון עם פרווה סבוכה'});
+$('cRange').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
+
+/* ---------- albums ---------- */
 const GAL=[
-  ['מיקי','פודל טוי, עיצוב טדי',{fur:'#f1c38f',hair:'#d58a4a',shade:'#8a4a1a',afro:1,ear:'none',bow:PK}],
-  ['לולה','ביישון, תספורת עגולה',{fur:'#ffffff',hair:'#fff8ee',shade:'#d9b48c',afro:1,ear:'none',bow:OR,collar:MU}],
-  ['פפר','שנאוצר, זקן וגבות',{fur:'#9a9da3',shade:'#5c5f66',ear:'up',mz:'#d7d9dc',beard:'#e4e6e8',collar:MU}],
-  ['בני','קוקר ספנייל, אוזניים',{fur:'#c06f35',shade:'#6e3412',ear:'flop',collar:MU}],
-  ['שוקו','קורגי, רחצה ודילול',{fur:'#e58f3f',shade:'#8f4710',ear:'up',mz:'#fff3e0',shades:1,lens:MU,collar:PK}],
-  ['רקסי','שיצו, תספורת קיץ',{fur:'#f3e8d8',shade:'#8a6a4e',ear:'flop',bow:PK,collar:OR}]
+  ['מיקי','פודל טוי, עיצוב טדי',PK,{fur:'#f1c38f',hair:'#d58a4a',shade:'#8a4a1a',afro:1,ear:'none',bow:PK}],
+  ['לולה','ביישון, תספורת עגולה',OR,{fur:'#ffffff',hair:'#fff8ee',shade:'#d9b48c',afro:1,ear:'none',bow:OR,collar:MU}],
+  ['פפר','שנאוצר, זקן וגבות',MU,{fur:'#9a9da3',shade:'#5c5f66',ear:'up',mz:'#d7d9dc',beard:'#e4e6e8',collar:MU}],
+  ['בני','קוקר ספנייל, אוזניים',PK,{fur:'#c06f35',shade:'#6e3412',ear:'flop',collar:MU}],
+  ['שוקו','קורגי, רחצה ודילול',MU,{fur:'#e58f3f',shade:'#8f4710',ear:'up',mz:'#fff3e0',shades:1,lens:MU,collar:PK}],
+  ['רקסי','שיצו, תספורת קיץ',OR,{fur:'#f3e8d8',shade:'#8a6a4e',ear:'flop',bow:PK,collar:OR}]
 ];
-$('albums').innerHTML=GAL.map(([n,b,o],i)=>`<figure class="al"><div class="cov s${i+1}"><span class="disc" aria-hidden="true"></span>${dog({...o,label:`${n}, ${b}`})}</div><figcaption><b>${n}</b><span>${b}</span></figcaption></figure>`).join('');
+$('albums').innerHTML=GAL.map(([nm,b,c,o],i)=>`<figure class="al rv" style="--i:${i%3}" tabindex="0" aria-label="${nm}, ${b}"><div class="crate"><div class="vin" aria-hidden="true"><div class="rec" style="--c:${c}"></div></div><div class="cov s${i+1}"><span class="side">צד א׳</span>${dog({...o,label:`${nm}, ${b}`})}</div></div><figcaption><b>${nm}</b><span>${b}</span></figcaption></figure>`).join('');
+document.querySelectorAll('.al').forEach(a=>{
+  a.addEventListener('click',()=>{const on=a.classList.contains('on');document.querySelectorAll('.al.on').forEach(x=>x.classList.remove('on'));if(!on)a.classList.add('on')});
+  a.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();a.click()}});
+});
 
-/* faq */
+/* ---------- tips cassettes ---------- */
+const TIPS=[
+  ['מברישים פעם-פעמיים בשבוע',PK,'פרווה ארוכה או מתולתלת מסתבכת מהר. הברשה קצרה מונעת קשרים, ואז לא צריך לקצר הכל בתור הבא.'],
+  ['לא מגזימים ברחצות',MU,'לרוב הכלבים רחצה בבית פעם בחודש מספיקה. יותר מזה מייבש את העור ואת הפרווה.'],
+  ['מקשיבים לציפורניים',OR,'אם שומעים "טק טק" על הרצפה, הגיע הזמן לגזום. ציפורניים ארוכות משנות את ההליכה.'],
+  ['מייבשים אוזניים',PE,'אחרי ים או בריכה, ייבוש עדין של האוזניים מונע דלקות, במיוחד אצל כלבים עם אוזניים שמוטות.']
+];
+$('cass').innerHTML=TIPS.map(([b,c,p],i)=>`<div class="cs rv" style="--c:${c};--i:${i%2}"><div class="lab"><b>${b}</b><p>${p}</p></div><div class="win2" aria-hidden="true"><span class="reel"></span><span class="reel"></span></div></div>`).join('');
+
+/* ---------- jukebox arcs ---------- */
+$('jarcs').innerHTML=[[300,PK],[260,OR],[220,MU],[180,PE]].map(([r,c],i)=>`<path class="jarc" style="--k:${i}" d="M${320-r} 240a${r} ${r} 0 0 1 ${2*r} 0" fill="none" stroke="${c}" stroke-width="26"/>`).join('')+`<circle cx="320" cy="240" r="140" fill="${BR2}"/>${Array.from({length:7},(_,i)=>`<path d="M${230+i*30} 240V${150+Math.abs(3-i)*14}" stroke="${MU}" stroke-width="8" stroke-linecap="round" opacity=".55"/>`).join('')}`;
+
+/* ---------- booking ---------- */
+const WD=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const WDS=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
+const today=new Date();today.setHours(0,0,0,0);
+const DAYS=Array.from({length:14},(_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return d});
+const SLOTS={w:['08:30','10:00','11:30','13:00','14:30','16:00','17:30'],f:['08:00','09:30','11:00','12:30']};
+const slots=d=>d.getDay()===5?SLOTS.f:d.getDay()===6?[]:SLOTS.w;
+const taken=(d,i)=>((d.getDate()*7+d.getMonth()*3+i*11)%5)<2;
+const past=(d,t)=>{if(d.getTime()!==today.getTime())return false;const[h,m]=t.split(':').map(Number);const nw=new Date();return h*60+m<nw.getHours()*60+nw.getMinutes()+60};
+const avail=d=>slots(d).map((t,i)=>({t,off:taken(d,i)})).filter(x=>!past(d,x.t));
+const free=d=>avail(d).some(x=>!x.off);
+S.day=Math.max(0,DAYS.findIndex(free));
+const dLabel=(d,i)=>i===0?'היום':i===1?'מחר':`יום ${WDS[d.getDay()]}`;
+const fmt=d=>`${d.getDate()}.${d.getMonth()+1}`;
+let flipDay=false,flipTime=false;
+
+function rSizes(){$('sizes').innerHTML=SZ.map((s,i)=>`<button type="button" class="pb" style="--c:${[PK,MU,OR][i]}" data-size="${i}" aria-pressed="${S.size===i}">${s.n}<small>${s.d}</small></button>`).join('')}
+function rSvcs(){$('svcs').innerHTML=SVC.map((s,i)=>`<button type="button" class="pb" style="--c:${PE}" data-svc="${i}" aria-pressed="${S.svc===i}">${s.n}<small>${dur(s.m[S.size])}</small><span class="pr">${s.p[S.size]} ₪</span></button>`).join('')}
+function rDays(){
+  const sl=$('days').scrollLeft;
+  $('days').innerHTML=DAYS.map((d,i)=>{const ok=free(d);return `<button type="button" class="fl${flipDay&&S.day===i?' flip':''}" data-day="${i}" aria-pressed="${S.day===i}" ${ok?'':'disabled'} aria-label="${dLabel(d,i)} ${fmt(d)}${ok?'':', אין תורים פנויים'}"><small>${dLabel(d,i)}</small><b>${d.getDate()}</b><small>${d.getDay()===6?'סגור':fmt(d)}</small></button>`}).join('');
+  $('days').scrollLeft=sl;flipDay=false;
+}
+function rTimes(){
+  const d=DAYS[S.day],a=avail(d);
+  $('times').innerHTML=a.length?a.map(({t,off})=>`<button type="button" class="fl tm${flipTime&&S.time===t?' flip':''}" data-time="${t}" aria-pressed="${S.time===t}" ${off?`disabled aria-label="${t} תפוס"`:''}>${t}${off?'<small>תפוס</small>':''}</button>`).join(''):'<p>אין שעות פנויות ביום הזה. בחרו יום אחר.</p>';
+  flipTime=false;
+}
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const val=id=>$(id).value.trim();
+const okPhone=()=>val('fPhone').replace(/\D/g,'').length>=9;
+const missing=()=>[!S.time&&['gTime','שעה'],!val('fName')&&['lName','שם'],!okPhone()&&['lPhone','טלפון']].filter(Boolean);
+function message(){
+  const s=SVC[S.svc],d=DAYS[S.day];
+  const L=['היי! אשמח לקבוע תור במסרק:',`טיפול: ${s.n} (כלב ${SZ[S.size].n})`,`מתי: יום ${WD[d.getDay()]}, ${fmt(d)} בשעה ${S.time||''}`,`משך משוער: ${dur(s.m[S.size])}`,`מחיר: ${s.p[S.size]} ₪`];
+  if(val('fDog'))L.push(`שם הכלב: ${val('fDog')}`);
+  if(val('fBreed'))L.push(`גזע: ${val('fBreed')}`);
+  L.push(`שם: ${val('fName')}`,`טלפון: ${val('fPhone')}`);
+  if(val('fNote'))L.push(`הערות: ${val('fNote')}`);
+  return L.join('\n');
+}
+function rSum(){
+  const s=SVC[S.svc],d=DAYS[S.day];
+  const rows=[['טיפול',s.n],['גודל',SZ[S.size].n],['יום',`${WD[d.getDay()]}, ${fmt(d)}`],['שעה',S.time||'עוד לא נבחרה'],['משך משוער',dur(s.m[S.size])]];
+  if(val('fDog'))rows.unshift(['הכלב',val('fDog')]);
+  $('sum').innerHTML=rows.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('');
+  $('tot').textContent=s.p[S.size]+' ₪';
+  const m=missing();
+  $('go').classList.toggle('off',m.length>0);
+  $('go').href=`${WA}?text=${encodeURIComponent(message())}`;
+  if(!m.length)$('mmsg').textContent='';
+}
+function rAll(){rSizes();rSvcs();rDays();rTimes();rSum()}
+
+document.addEventListener('click',e=>{
+  const pk=e.target.closest('[data-pick]');
+  if(pk){S.svc=+pk.dataset.pick;rSvcs();rSum();return}
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.size){S.size=+b.dataset.size;rSizes();rSvcs();rSum()}
+  else if(b.dataset.svc){S.svc=+b.dataset.svc;rSvcs();rSum()}
+  else if(b.dataset.day){if(S.day!==+b.dataset.day){S.day=+b.dataset.day;S.time=null;flipDay=true;rDays();rTimes();rSum()}}
+  else if(b.dataset.time){S.time=b.dataset.time;flipTime=true;rTimes();rSum()}
+});
+document.querySelector('.ctrl').addEventListener('input',rSum);
+
+function confetti(){
+  if(RM)return;
+  const box=$('won'),C=[OR,MU,PK,PE];
+  for(let i=0;i<34;i++){const s=document.createElement('span');s.className='cf';const a=Math.random()*Math.PI*2,r=90+Math.random()*180;
+    s.style.cssText=`background:${C[i%4]};left:50%;top:10px;--x:${(Math.cos(a)*r).toFixed(0)}px;--y:${(Math.sin(a)*r-60).toFixed(0)}px;animation-delay:${(Math.random()*.25).toFixed(2)}s`;
+    box.appendChild(s);setTimeout(()=>s.remove(),2100)}
+}
+$('go').addEventListener('click',e=>{
+  rSum();
+  const m=missing();
+  document.querySelectorAll('.miss').forEach(x=>x.classList.remove('miss'));
+  if(m.length){
+    e.preventDefault();
+    $('mmsg').textContent=`חסר: ${m.map(x=>x[1]).join(', ')}`;
+    m.forEach(([id])=>{const el=$(id);void el.offsetWidth;el.classList.add('miss')});
+    $(m[0][0]).scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});
+    return;
+  }
+  const s=SVC[S.svc],d=DAYS[S.day],t=$('tix');
+  t.textContent='';
+  const h=document.createElement('h4');h.textContent='כרטיס תור · מסרק';t.appendChild(h);
+  const lines=[`${s.n} · כלב ${SZ[S.size].n}`,`יום ${WD[d.getDay()]}, ${fmt(d)} בשעה ${S.time}`,`משך משוער ${dur(s.m[S.size])} · ${s.p[S.size]} ₪`];
+  if(val('fDog'))lines.unshift(`הכלב: ${val('fDog')}${val('fBreed')?` (${val('fBreed')})`:''}`);
+  lines.push(`${val('fName')} · ${val('fPhone')}`);
+  lines.forEach(x=>{const p=document.createElement('p');p.textContent=x;t.appendChild(p)});
+  const st=document.createElement('span');st.className='stamp';st.textContent='מוכן לשליחה בוואטסאפ';t.appendChild(st);
+  $('pre').hidden=true;$('won').hidden=false;
+  const jb=$('jb');jb.classList.remove('won');void jb.offsetWidth;jb.classList.add('won');
+  setTimeout(confetti,1700);
+});
+$('again').addEventListener('click',()=>{
+  $('jb').classList.remove('won');$('won').hidden=true;$('pre').hidden=false;
+  S.time=null;document.querySelectorAll('.ctrl input,.ctrl textarea').forEach(x=>x.value='');rAll();
+  $('booking').scrollIntoView({behavior:RM?'auto':'smooth'});
+});
+rAll();
+
+/* ---------- faq ---------- */
 const FAQ=[
+  ['הכלב שלי לחוץ ממספרות. זה יתאים לו?','בשביל זה הסטודיו בנוי כך. יש רק כלב אחד בכל פעם, בלי רעש של כלבים אחרים, ואנחנו לוקחים הפסקות כשצריך.'],
   ['צריך להביא פנקס חיסונים?','כן. נבקש לראות פנקס חיסונים בתוקף, כולל כלבת ומשושה. אפשר גם לשלוח צילום בוואטסאפ לפני התור.'],
   ['כמה זמן לוקח טיפול?','בין 20 דקות לשלוש שעות, לפי הטיפול וגודל הכלב. נשלח לכם הודעה ותמונה כשהכלב מוכן.'],
   ['אפשר לבטל או להזיז תור?','כן, עד 24 שעות לפני התור, בהודעת וואטסאפ.'],
   ['איך משלמים?','בסטודיו, בסוף הטיפול: מזומן, אשראי או ביט.']
 ];
-$('faqList').innerHTML=FAQ.map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('faqList').innerHTML=FAQ.map(([q,a],i)=>`<details class="rv" style="--i:${i}" ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* ---------- scroll reveals ---------- */
+const els=document.querySelectorAll('.rv,.rvw,.road');
+if(RM||!('IntersectionObserver' in window))els.forEach(x=>x.classList.add('in'));
+else{const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{threshold:.15,rootMargin:'0px 0px -40px 0px'});els.forEach(x=>io.observe(x))}
+
+/* ---------- groovy cursor trail (desktop) ---------- */
+if(!RM&&matchMedia('(pointer:fine)').matches){
+  const C=[OR,MU,PK,OR,MU,PK,PE,OR];
+  const box=document.createElement('div');box.className='trails';box.setAttribute('aria-hidden','true');document.body.appendChild(box);
+  const dots=C.map((c,i)=>{const d=document.createElement('span');d.className='trail';d.style.background=c;d.dataset.o=(1-i/10).toFixed(2);d.style.scale=(1-i*.08).toFixed(2);box.appendChild(d);return{el:d,x:-50,y:-50}});
+  let mx=-50,my=-50,raf=0,idle=0;
+  const tick=()=>{let px=mx,py=my,moving=false;for(const d of dots){const nx=d.x+(px-d.x)*.35,ny=d.y+(py-d.y)*.35;if(Math.abs(nx-d.x)+Math.abs(ny-d.y)>.1)moving=true;d.x=nx;d.y=ny;d.el.style.transform=`translate(${nx}px,${ny}px)`;px=nx;py=ny}
+    raf=moving||Date.now()-idle<200?requestAnimationFrame(tick):0};
+  let shown=false;
+  addEventListener('pointermove',e=>{if(!shown){shown=true;for(const d of dots){d.x=e.clientX;d.y=e.clientY;d.el.style.opacity=d.el.dataset.o}}mx=e.clientX;my=e.clientY;idle=Date.now();if(!raf)raf=requestAnimationFrame(tick)},{passive:true});
+}
 }
 </script>
 </body>
