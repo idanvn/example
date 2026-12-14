@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מסרק: שישה כיווני עיצוב</title>
+<meta name="claude:search" content="עמוד בחירה בין שישה כיווני עיצוב שונים לאתר של סטודיו לטיפוח כלבים: מגזין, בועות, גריד, ספא לילה, מסך מפוצל ורטרו 70. כל כרטיס מציג תצוגה חיה מוקטנת של האתר וקישור לפתיחה מלאה. Design directions chooser, moodboard of landing page styles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0f0f10;color:#f3f3f3;font:17px/1.55 "Assistant",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+header h1{font-size:clamp(36px,5vw,56px);line-height:1.05;margin:0 0 14px;font-weight:800}
+header p{color:#a9a9ad;max-width:40em;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:clamp(28px,4vw,48px)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{display:block;text-decoration:none;color:inherit;background:#18181a;border-radius:20px;overflow:hidden;border:1px solid #26262a;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#55555c}
+.card:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:#222}
+.shot iframe{position:absolute;top:0;right:0;width:1440px;height:900px;border:0;transform-origin:top right;pointer-events:none}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px}
+.meta h2{margin:0;font-size:26px;line-height:1.1}
+.meta p{margin:4px 0 0;color:#a9a9ad;font-size:15px}
+.meta span{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:#0f0f10;font-weight:700;font-size:15px}
+footer{color:#77777d;font-size:14px}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-bottom:0">
+  <div class="wrap">
+    <h1>מסרק, סטודיו לטיפוח כלבים: שישה כיוונים</h1>
+    <p>אותו עסק ואותו תוכן בשישה עיצובים שונים לגמרי. לחצו על כרטיס כדי לפתוח את האתר המלא. בכל האתרים קביעת התור נעשית בוואטסאפ.</p>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap grid" id="grid"></div>
+</main>
+<footer class="band" style="padding-top:0"><div class="wrap">כל התוכן, המחירים ופרטי הקשר באתרים הם לדוגמה.</div></footer>
+<script>
+{
+const S=[
+  ['editorial','מגזין','שער של מגזין אופנה: טיפוגרפיה ענקית, איור בקו דיו ומחירון בסגנון תפריט'],
+  ['bubbles','בועות','עולם צבעוני של מדבקות: אמבטיה מלאה בועות, קווי מתאר עבים ושמחה'],
+  ['grid','גריד','פוסטר שוויצרי: רשת חשופה, טבלת מחירים וכלבים גאומטריים בסגנון באוהאוס'],
+  ['luxe','ספא לילה','ספא יוקרתי בגוונים כהים: איורים בקו אחד רציף, הרבה אוויר ותפריט טיפולים'],
+  ['split','מסך מפוצל','מסך מפוצל ונקי: פאנל איור קבוע שמתחלף תוך כדי גלילה, כמו דף מוצר'],
+  ['retro','רטרו 70','גרוב של שנות ה-70: שמש זורחת, פסי קשת, חותמת מסתובבת וכרטיסי מחיר']
+];
+const g=document.getElementById('grid');
+g.innerHTML=S.map(([f,n,d])=>`<a class="card" href="styles/${f}.html"><div class="shot"><iframe src="styles/${f}.html" loading="lazy" tabindex="-1" aria-hidden="true" title="${n}"></iframe></div><div class="meta"><div><h2>${n}</h2><p>${d}</p></div><span>לפתיחה</span></div></a>`).join('');
+const fit=()=>{for(const s of document.querySelectorAll('.shot')){const f=s.firstElementChild;f.style.transform=`scale(${s.clientWidth/1440})`}};
+const ro=new ResizeObserver(fit);ro.observe(g);fit();
+}
+</script>
+</body>
+</html>

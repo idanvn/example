@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מסרק רטרו 70</title>
+<meta name="claude:search" content="דף נחיתה בעברית לסטודיו לטיפוח כלבים בסגנון רטרו של שנות השבעים: חום שוקולד, כתום, חרדל וורוד, שמש עם קרניים, קשתות פסים, כלב עם תסרוקת אפרו ומשקפי שמש, מחירון בצורת כרטיסים וגלריה בצורת עטיפות תקליטים. קביעת תור דרך וואטסאפ. Groovy 70s retro dog grooming landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--br:#3b1f12;--br2:#2a150b;--or:#ff7a1a;--mu:#f2b705;--pk:#f59fc0;--pe:#fff3e0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--br);color:var(--pe);font:17px/1.6 "Rubik",system-ui,sans-serif;overflow-x:clip}
+svg{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{font-family:"Suez One","Rubik",serif;font-weight:400;margin:0;line-height:1.05}
+.groovy{text-shadow:3px 3px 0 var(--mu),6px 6px 0 var(--or),9px 9px 0 var(--pk)}
+:focus-visible{outline:3px solid var(--mu);outline-offset:4px;border-radius:8px}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--mu);color:var(--br);font-weight:800;font-size:18px;text-decoration:none;border:3px solid var(--br);box-shadow:5px 5px 0 var(--br2);transition:transform .15s,box-shadow .15s}
+.pill:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--br2)}
+.pill svg{width:22px;height:22px}
+.tag{display:inline-block;padding:4px 14px;border-radius:999px;background:var(--pk);color:var(--br);font-weight:700;font-size:14px}
+.note{font-size:14px;opacity:.75}
+
+/* top */
+.back{display:block;text-align:center;background:var(--br2);color:var(--pe);font-size:14px;padding:10px;text-decoration:none;min-height:44px}
+.back:hover{text-decoration:underline}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font:400 34px/1 "Suez One",serif;color:var(--mu)}
+.logo small{display:block;font-size:13px;opacity:.8}
+.logo svg{width:46px;height:46px}
+header .pill{min-height:46px;padding:0 18px;font-size:16px}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:clamp(20px,4vw,48px) max(5vw,16px) 0;overflow:hidden}
+.hero h1{font-size:clamp(46px,8.5vw,112px);color:var(--pe);max-width:13em;margin:0 auto}
+.hero .lead{max-width:34em;margin:26px auto 0;font-size:clamp(17px,1.6vw,20px)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px;align-items:center}
+.hero .ctas span{font-weight:700;direction:ltr}
+.stage{position:relative;max-width:900px;margin:30px auto 0}
+.seal{position:absolute;top:6%;left:2%;width:clamp(110px,16vw,170px);animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* wavy */
+.wave{display:block;width:100%;height:clamp(40px,6vw,80px)}
+
+/* why */
+.why{background:var(--or);color:var(--br)}
+.why h2{font-size:clamp(40px,5.5vw,72px);text-align:center;margin-bottom:clamp(30px,4vw,56px)}
+.badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+.badge{aspect-ratio:1;border-radius:50%;background:var(--pe);border:4px solid var(--br);box-shadow:8px 8px 0 var(--br);display:grid;place-content:center;text-align:center;padding:14%;max-width:340px;width:100%;margin:auto}
+.badge:nth-child(2){background:var(--mu)}.badge:nth-child(3){background:var(--pk)}
+.badge b{font:400 clamp(24px,2.6vw,34px)/1.05 "Suez One",serif;display:block;margin-bottom:8px}
+.badge p{font-size:clamp(14px,1.3vw,16px);font-weight:500}
+@media(max-width:760px){.badges{grid-template-columns:minmax(0,1fr)}.badge{max-width:300px}}
+
+/* prices */
+.prices h2,.works h2,.ba h2,.faq h2{font-size:clamp(40px,5.5vw,72px)}
+.sub{margin-top:14px;max-width:34em;opacity:.9}
+.tickets{display:grid;gap:18px;margin-top:clamp(30px,4vw,52px)}
+.tk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);color:var(--br);border-radius:18px;
+ -webkit-mask:radial-gradient(circle 14px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat,radial-gradient(circle 14px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat;
+ mask:radial-gradient(circle 14px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat,radial-gradient(circle 14px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat}
+.tk>div{padding:22px clamp(20px,3vw,36px)}
+.tk .main{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.tk h3{font-size:clamp(28px,3vw,40px)}
+.tk .main p{font-size:16px;font-weight:500}
+.tk .main .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.tk .main .row span{padding:3px 12px;border-radius:999px;background:var(--br);color:var(--pe);font-size:14px;font-weight:700}
+.tk .stub{border-inline-start:3px dashed var(--br);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-items:center;text-align:center}
+.tk .stub small{display:block;font-size:13px;font-weight:700}
+.tk .stub b{font:400 clamp(28px,3vw,40px)/1 "Suez One",serif}
+.tk .stub b i{font-style:normal;font-size:.55em;margin-inline-start:2px}
+.tk:nth-child(3n+1){background:var(--mu)}.tk:nth-child(3n+2){background:var(--pk)}.tk:nth-child(3n){background:var(--or)}
+@media(max-width:700px){.tk{grid-template-columns:minmax(0,1fr)}.tk .stub{border-inline-start:0;border-top:3px dashed var(--br)}}
+
+/* before after */
+.ba{background:var(--pk);color:var(--br)}
+.ba .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ba .pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center}
+.ba figure{margin:0;border:4px solid var(--br);border-radius:24px;overflow:hidden;box-shadow:8px 8px 0 var(--br);background:var(--pe)}
+.ba figure svg{width:100%}
+.ba figcaption{background:var(--br);color:var(--pe);text-align:center;font:400 22px/1 "Suez One",serif;padding:12px}
+.ba .arr{width:44px}
+.ba dl{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.ba dl div{background:var(--br);color:var(--pe);border-radius:999px;padding:8px 18px}
+.ba dt{display:inline;font-size:14px;opacity:.8}
+.ba dd{display:inline;margin:0 6px 0 0;font-weight:800}
+@media(max-width:820px){.ba .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.albums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,30px);margin-top:clamp(30px,4vw,52px)}
+.al{margin:0}
+.al .cov{aspect-ratio:1;border-radius:6px;overflow:hidden;position:relative;box-shadow:0 0 0 4px var(--br2),10px 10px 0 var(--br2);display:flex;align-items:flex-end;justify-content:center;transition:transform .25s}
+.al:hover .cov{transform:rotate(-2deg) scale(1.02)}
+.al .cov svg{width:86%}
+.al .cov .disc{position:absolute;top:12px;left:12px;width:22%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#1a0d06 0 2px,#2a150b 2px 4px);display:grid;place-items:center}
+.al .cov .disc::after{content:"";width:34%;aspect-ratio:1;border-radius:50%;background:var(--mu)}
+.al figcaption{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding-top:16px;flex-wrap:wrap}
+.al figcaption b{font:400 26px/1 "Suez One",serif;color:var(--mu)}
+.al figcaption span{font-size:15px;opacity:.85}
+@media(max-width:820px){.albums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.s1{background:repeating-linear-gradient(180deg,var(--or) 0 22px,var(--mu) 22px 44px,var(--pk) 44px 66px,var(--pe) 66px 88px)}
+.s2{background:repeating-radial-gradient(circle at 50% 110%,var(--mu) 0 20px,var(--or) 20px 40px,var(--br) 40px 60px,var(--pk) 60px 80px)}
+.s3{background:repeating-conic-gradient(from 0deg at 50% 100%,var(--or) 0 9deg,var(--mu) 9deg 18deg)}
+.s4{background:repeating-linear-gradient(135deg,var(--pk) 0 26px,var(--pe) 26px 52px)}
+.s5{background:repeating-linear-gradient(90deg,var(--br) 0 18px,var(--or) 18px 36px,var(--mu) 36px 54px)}
+.s6{background:repeating-radial-gradient(circle at 50% 50%,var(--pk) 0 16px,var(--mu) 16px 32px)}
+
+/* faq */
+.faq{background:var(--mu);color:var(--br)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:820px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+details{background:var(--pe);border:3px solid var(--br);border-radius:22px;margin-bottom:12px;box-shadow:5px 5px 0 var(--br)}
+summary{list-style:none;cursor:pointer;padding:16px 22px;font-weight:800;font-size:18px;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 30px/1 "Suez One",serif;color:var(--or);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 18px}
+
+/* footer */
+footer{text-align:center}
+footer h2{font-size:clamp(48px,8vw,104px)}
+footer .pill{margin-top:34px;min-height:60px;font-size:20px;padding:0 34px}
+footer .num{margin-top:14px;font-weight:700;font-size:20px;direction:ltr}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:760px;margin:52px auto 0;text-align:start}
+.info div{border:3px solid var(--mu);border-radius:24px;padding:22px 26px}
+.info h3{color:var(--mu);font-size:26px;margin-bottom:10px}
+.info ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.info li{display:flex;justify-content:space-between;gap:12px}
+@media(max-width:620px){.info{grid-template-columns:minmax(0,1fr)}}
+.base{margin-top:48px;padding-top:20px;border-top:2px dashed rgba(255,243,224,.3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
+
+.wa{position:fixed;bottom:18px;left:18px;z-index:40;width:66px;height:66px;border-radius:50%;background:var(--mu);border:4px solid var(--br);box-shadow:5px 5px 0 var(--br2);display:grid;place-items:center;animation:bob 3s ease-in-out infinite}
+.wa svg{width:34px;height:34px}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-6deg)}}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">→ כל הסגנונות</a>
+
+<header>
+  <a class="logo" href="#top" aria-label="מסרק, סטודיו לטיפוח כלבים">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#ff7a1a"/><circle cx="24" cy="24" r="16" fill="#f2b705"/><circle cx="24" cy="24" r="10" fill="#f59fc0"/><path d="M14 22h20v5H14z" fill="#3b1f12"/><path d="M16 27v8M20 27v9M24 27v9M28 27v9M32 27v8" stroke="#3b1f12" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span><b>מסרק</b><small>סטודיו לטיפוח כלבים</small></span>
+  </a>
+  <a class="pill" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">קביעת תור בוואטסאפ</a>
+</header>
+
+<section class="hero" id="top">
+  <span class="tag">סטודיו לטיפוח כלבים · תל אביב</span>
+  <h1 class="groovy" style="margin-top:18px">כלב אחד בכל פעם. בלי כלובים, בלי לחץ.</h1>
+  <p class="lead">רחצה, תספורת ועיצוב פרווה בסטודיו שקט. הכלב שלכם מקבל את כל תשומת הלב, ואתם מקבלים תמונה בוואטסאפ כשהוא מוכן לאיסוף.</p>
+  <div class="ctas">
+    <a class="pill" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.7A13 13 0 1 0 16 3z" fill="#3b1f12"/><path d="M11.5 9.5c.5-.4 1.4-.4 1.7.2l1.2 2.6c.2.5 0 1-.4 1.4l-.8.8c.8 1.8 2.3 3.3 4.2 4.2l.8-.8c.4-.4.9-.5 1.4-.3l2.6 1.2c.6.3.7 1.2.2 1.7-1.2 1.4-3 1.8-4.6 1.1a13.4 13.4 0 0 1-7.4-7.4c-.6-1.6-.2-3.4 1.1-4.7z" fill="#f2b705"/></svg>קביעת תור בוואטסאפ</a>
+    <span>050-000-0000</span>
+  </div>
+  <div class="stage" id="stage"></div>
+</section>
+
+<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 20 Q150 0 300 20T600 20T900 20T1200 20V80H0z" fill="#f2b705"/>
+  <path d="M0 40 Q150 20 300 40T600 40T900 40T1200 40V80H0z" fill="#f59fc0"/>
+  <path d="M0 60 Q150 40 300 60T600 60T900 60T1200 60V80H0z" fill="#ff7a1a"/>
+</svg>
+
+<section class="band why" aria-labelledby="whyT" style="padding-top:clamp(30px,4vw,60px)">
+  <div class="wrap">
+    <h2 id="whyT">למה אצלנו זה אחרת</h2>
+    <div class="badges">
+      <div class="badge"><b>כלב אחד בכל פעם</b><p>אין כלבים אחרים שנובחים מסביב ואין המתנה בכלוב. רק הוא והמספריים.</p></div>
+      <div class="badge"><b>מוצרים טבעיים</b><p>שמפו ומרכך על בסיס צמחי, ובקבוק נפרד לעור רגיש לפי בקשה.</p></div>
+      <div class="badge"><b>תמונה בוואטסאפ</b><p>הודעה כשמתחילים ותמונה כשמסיימים, כדי שתדעו בדיוק מתי לבוא.</p></div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#ff7a1a">
+  <path d="M0 30 Q150 60 300 30T600 30T900 30T1200 30V80H0z" fill="#f59fc0"/>
+  <path d="M0 50 Q150 80 300 50T600 50T900 50T1200 50V80H0z" fill="#3b1f12"/>
+</svg>
+
+<section class="band prices" id="prices">
+  <div class="wrap">
+    <h2 class="groovy">המחירון</h2>
+    <p class="sub">המחיר תלוי בגודל הכלב: קטן עד 10 ק״ג, בינוני 10–25 ק״ג, גדול מעל 25 ק״ג. כל המחירים בשקלים.</p>
+    <div class="tickets" id="tickets"></div>
+  </div>
+</section>
+
+<section class="band ba" id="ba">
+  <div class="wrap">
+    <div>
+      <h2>לפני ואחרי</h2>
+      <p class="sub">ביישון בן שלוש, אחרי שלושה חודשים בלי טיפוח. רחצה, התרת קשרים, תספורת מספריים מלאה ופפיון חדש.</p>
+      <dl><div><dt>זמן טיפול</dt><dd>שעתיים</dd></div><div><dt>קשרים שהותרו</dt><dd>כולם</dd></div></dl>
+    </div>
+    <div class="pair" id="pair"></div>
+  </div>
+</section>
+
+<section class="band works" id="works">
+  <div class="wrap">
+    <h2 class="groovy">הלהיטים של השבוע</h2>
+    <p class="sub">כל כלב מקבל תספורת שמתאימה לגזע, לפרווה ולאופי שלו. איורים לדוגמה, באתר הסופי יוצגו כאן תמונות אמיתיות מהסטודיו.</p>
+    <div class="albums" id="albums"></div>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <h2>לפני שמגיעים</h2>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <h2 class="groovy">נתראה בסטודיו</h2>
+    <a class="pill" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener">שלחו לנו הודעה וקבעו תור</a>
+    <p class="num">050-000-0000</p>
+    <div class="info">
+      <div><h3>שעות פתיחה</h3><ul><li><span>א׳–ה׳</span><span>08:30–19:00</span></li><li><span>ו׳</span><span>08:00–14:00</span></li><li><span>שבת</span><span>סגור</span></li></ul></div>
+      <div><h3>איפה אנחנו</h3><ul><li>רחוב העצמאות 12, תל אביב</li><li>חניה צמודה לסטודיו</li></ul></div>
+    </div>
+    <div class="base"><span>© מסרק, סטודיו לטיפוח כלבים</span><span class="note">תוכן, מחירים ופרטי קשר לדוגמה</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/972500000000?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%97" target="_blank" rel="noopener" aria-label="קביעת תור בוואטסאפ"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.7A13 13 0 1 0 16 3z" fill="#3b1f12"/><path d="M11.5 9.5c.5-.4 1.4-.4 1.7.2l1.2 2.6c.2.5 0 1-.4 1.4l-.8.8c.8 1.8 2.3 3.3 4.2 4.2l.8-.8c.4-.4.9-.5 1.4-.3l2.6 1.2c.6.3.7 1.2.2 1.7-1.2 1.4-3 1.8-4.6 1.1a13.4 13.4 0 0 1-7.4-7.4c-.6-1.6-.2-3.4 1.1-4.7z" fill="#f2b705"/></svg></a>
+
+<script>
+{
+const BR='#3b1f12',OR='#ff7a1a',MU='#f2b705',PK='#f59fc0',PE='#fff3e0';
+let n=0;
+const $=id=>document.getElementById(id);
+
+/* chunky outlined retro dog with halftone shading */
+function dog(o){
+  const id='g'+(n++),f=o.fur,h=o.hair||f,s=o.shade;
+  const ST=`stroke="${BR}" stroke-width="4" stroke-linejoin="round"`;
+  const cl=(a,fill,st)=>a.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${st?ST:''}/>`).join('');
+  let afro='';
+  if(o.afro){const a=[];const R=o.messy?74:68;for(let t=0;t<360;t+=o.messy?24:30){const r=t*Math.PI/180;a.push([+(100+R*Math.cos(r)).toFixed(1),+(96+R*.86*Math.sin(r)).toFixed(1),o.messy?(t%48?26:20):24])}
+    a.push([100,96,62]);afro=cl(a,h,1)+cl(a,h,0);}
+  let ears='';
+  if(o.ear==='flop')ears=`<path d="M52 86q-26 10-24 58q2 24 22 22q14-2 16-30z" fill="${s}" ${ST}/><path d="M148 86q26 10 24 58q-2 24-22 22q-14-2-16-30z" fill="${s}" ${ST}/>`;
+  if(o.ear==='up')ears=`<path d="M58 84 60 26q4-8 12-2l28 40z" fill="${f}" ${ST}/><path d="M142 84 140 26q-4-8-12-2l-28 40z" fill="${f}" ${ST}/><path d="M66 70 68 40l16 22z" fill="${PK}"/><path d="M134 70 132 40l-16 22z" fill="${PK}"/>`;
+  const face=`<ellipse cx="100" cy="116" rx="50" ry="46" fill="${f}" ${ST}/>`;
+  const ht=`<pattern id="h${id}" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.9" fill="${s}"/></pattern><clipPath id="c${id}"><ellipse cx="100" cy="116" rx="48" ry="44"/></clipPath>`;
+  const shade=`<g clip-path="url(#c${id})"><circle cx="146" cy="152" r="52" fill="url(#h${id})"/></g>`;
+  const eyes=o.shades?`<g><circle cx="80" cy="108" r="17" fill="${BR}"/><circle cx="120" cy="108" r="17" fill="${BR}"/><path d="M97 106h6" stroke="${BR}" stroke-width="5"/><path d="M70 100a12 12 0 0 1 10-6" stroke="${o.lens||PK}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M110 100a12 12 0 0 1 10-6" stroke="${o.lens||PK}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M63 104 50 98M137 104l13-6" stroke="${BR}" stroke-width="4" stroke-linecap="round"/></g>`
+    :o.messy?`<path d="M70 104q10 6 20 0M110 104q10 6 20 0" stroke="${BR}" stroke-width="4" fill="none" stroke-linecap="round"/>`
+    :`<circle cx="81" cy="106" r="7" fill="${BR}"/><circle cx="119" cy="106" r="7" fill="${BR}"/><circle cx="83" cy="104" r="2.2" fill="${PE}"/><circle cx="121" cy="104" r="2.2" fill="${PE}"/>`;
+  const fringe=o.messy?cl([[78,100,16],[100,94,16],[122,100,16]],h,1)+cl([[78,100,16],[100,94,16],[122,100,16]],h,0):'';
+  const snout=`<ellipse cx="100" cy="136" rx="25" ry="18" fill="${o.mz||PE}" ${ST}/>${o.beard?`<path d="M74 138q26 44 52 0q-4 32-26 34q-22-2-26-34z" fill="${o.beard}" ${ST}/>`:''}
+    <path d="M90 126h20q0 9-10 11q-10-2-10-11z" fill="${BR}"/>
+    ${o.messy?`<path d="M90 150q10-5 20 0" stroke="${BR}" stroke-width="4" fill="none" stroke-linecap="round"/>`:`<path d="M100 137v6M88 144q12 10 24 0" stroke="${BR}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M95 148q5 14 10 0z" fill="${PK}" ${ST}/>`}`;
+  const body=`<path d="M38 204q6-46 62-50q56 4 62 50z" fill="${o.afro?h:f}" ${ST}/><path d="M64 160q36 14 72 0l4 12q-40 16-80 0z" fill="${o.collar||OR}" ${ST}/><circle cx="100" cy="178" r="8" fill="${MU}" ${ST}/>`;
+  const mud=o.messy?`<g fill="${BR}" opacity=".35"><circle cx="58" cy="70" r="7"/><circle cx="140" cy="52" r="6"/><circle cx="150" cy="120" r="8"/><circle cx="60" cy="190" r="7"/></g>`:'';
+  const bow=o.bow?`<g transform="translate(138 48) rotate(-14)"><path d="M0 0-20-13-18 13z" fill="${o.bow}" ${ST}/><path d="M0 0 20-13 18 13z" fill="${o.bow}" ${ST}/><circle r="6" fill="${o.bow}" ${ST}/></g>`:'';
+  return `<svg viewBox="0 0 200 204" role="img" aria-label="${o.label||'איור של כלב'}"><defs>${ht}</defs>${body}${afro}${ears}${face}${shade}${snout}${eyes}${fringe}${mud}${bow}</svg>`;
+}
+const inner=s=>s.replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'');
+
+/* hero stage: sunburst + rainbow arcs + groovy dog + seal */
+{
+  const rays=Array.from({length:18},(_,i)=>{const a1=(180+i*10)*Math.PI/180,a2=(180+i*10+5)*Math.PI/180,R=700;return `<path d="M450 470L${450+R*Math.cos(a1)} ${470+R*Math.sin(a1)}L${450+R*Math.cos(a2)} ${470+R*Math.sin(a2)}z" fill="${i%2?OR:MU}" opacity=".9"/>`}).join('');
+  const arcs=[[330,PK],[290,OR],[250,MU],[210,PE]].map(([r,c])=>`<path d="M${450-r} 470a${r} ${r} 0 0 1 ${2*r} 0z" fill="${c}" stroke="${BR}" stroke-width="5"/>`).join('');
+  $('stage').innerHTML=`<svg viewBox="0 0 900 470" role="img" aria-label="כלב עם תסרוקת אפרו ומשקפי שמש עגולים יושב מול שמש שוקעת וקשת פסים">
+    <defs><clipPath id="hc"><rect width="900" height="470"/></clipPath></defs>
+    <g clip-path="url(#hc)">${rays}</g>${arcs}
+    <circle cx="450" cy="470" r="168" fill="${BR}"/>
+    <g transform="translate(290 118) scale(1.6)">${inner(dog({fur:'#f4c28a',hair:'#c8652a',shade:'#8a3d14',afro:1,shades:1,ear:'none',collar:PK,label:''}))}</g>
+  </svg>
+  <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><path id="cp" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
+    <circle cx="100" cy="100" r="96" fill="${PK}" stroke="${BR}" stroke-width="5"/>
+    <circle cx="100" cy="100" r="54" fill="${MU}" stroke="${BR}" stroke-width="4"/>
+    <text font-family="Rubik,sans-serif" font-weight="800" font-size="21" fill="${BR}" letter-spacing="1"><textPath href="#cp">טיפוח באהבה · תל אביב · טיפוח באהבה · תל אביב ·</textPath></text>
+    <path d="M78 96q22-30 44 0q-2 22-22 24q-20-2-22-24z" fill="${BR}"/><circle cx="88" cy="84" r="7" fill="${BR}"/><circle cx="112" cy="84" r="7" fill="${BR}"/><circle cx="76" cy="98" r="6" fill="${BR}"/><circle cx="124" cy="98" r="6" fill="${BR}"/>
+  </svg>`;
+}
+
+/* tickets */
+const SVC=[
+  ['רחצה וייבוש','שמפו טבעי, מרכך, ייבוש בפן וסירוק מלא','שעה עד שעה וחצי',[120,150,190]],
+  ['תספורת מלאה','רחצה, תספורת במכונה ובמספריים, ציפורניים ואוזניים','שעה וחצי עד שעתיים וחצי',[220,280,350]],
+  ['עיצוב מספריים','עבודת יד מלאה לפודל, ביישון ודודל','שעתיים עד שלוש',[300,380,460]],
+  ['טיפוח ראשון לגור','היכרות רגועה עם המים, המייבש והמספריים','45 דקות עד שעה',[140,140,160]],
+  ['ציפורניים ואוזניים','גזיזה, שיוף וניקוי אוזניים','20 עד 25 דקות',[60,60,70]]
+];
+const SZ=['קטן','בינוני','גדול'];
+$('tickets').innerHTML=SVC.map(([n,t,d,p])=>`<article class="tk"><div class="main"><h3>${n}</h3><p>${t}</p><div class="row"><span>${d}</span></div></div>
+  <div class="stub">${p.map((v,i)=>`<div><small>${SZ[i]}</small><b>${v}<i>₪</i></b></div>`).join('')}</div></article>`).join('');
+
+/* before / after */
+const arrow=`<svg class="arr" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="${MU}" stroke="${BR}" stroke-width="3"/><path d="M28 22H14M19 16l-6 6 6 6" stroke="${BR}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+$('pair').innerHTML=`<figure>${dog({fur:'#d9c7a8',hair:'#b9a483',shade:'#7d6a4c',afro:1,messy:1,ear:'none',collar:'#9a8a70',label:'לפני: ביישון עם פרווה סבוכה'})}<figcaption>לפני</figcaption></figure>${arrow}
+  <figure>${dog({fur:'#ffffff',hair:'#fff8ee',shade:'#e0b98f',afro:1,ear:'none',bow:OR,collar:PK,label:'אחרי: ביישון מסורק עם פפיון'})}<figcaption>אחרי</figcaption></figure>`;
+
+/* albums */
+const GAL=[
+  ['מיקי','פודל טוי, עיצוב טדי',{fur:'#f1c38f',hair:'#d58a4a',shade:'#8a4a1a',afro:1,ear:'none',bow:PK}],
+  ['לולה','ביישון, תספורת עגולה',{fur:'#ffffff',hair:'#fff8ee',shade:'#d9b48c',afro:1,ear:'none',bow:OR,collar:MU}],
+  ['פפר','שנאוצר, זקן וגבות',{fur:'#9a9da3',shade:'#5c5f66',ear:'up',mz:'#d7d9dc',beard:'#e4e6e8',collar:MU}],
+  ['בני','קוקר ספנייל, אוזניים',{fur:'#c06f35',shade:'#6e3412',ear:'flop',collar:MU}],
+  ['שוקו','קורגי, רחצה ודילול',{fur:'#e58f3f',shade:'#8f4710',ear:'up',mz:'#fff3e0',shades:1,lens:MU,collar:PK}],
+  ['רקסי','שיצו, תספורת קיץ',{fur:'#f3e8d8',shade:'#8a6a4e',ear:'flop',bow:PK,collar:OR}]
+];
+$('albums').innerHTML=GAL.map(([n,b,o],i)=>`<figure class="al"><div class="cov s${i+1}"><span class="disc" aria-hidden="true"></span>${dog({...o,label:`${n}, ${b}`})}</div><figcaption><b>${n}</b><span>${b}</span></figcaption></figure>`).join('');
+
+/* faq */
+const FAQ=[
+  ['צריך להביא פנקס חיסונים?','כן. נבקש לראות פנקס חיסונים בתוקף, כולל כלבת ומשושה. אפשר גם לשלוח צילום בוואטסאפ לפני התור.'],
+  ['כמה זמן לוקח טיפול?','בין 20 דקות לשלוש שעות, לפי הטיפול וגודל הכלב. נשלח לכם הודעה ותמונה כשהכלב מוכן.'],
+  ['אפשר לבטל או להזיז תור?','כן, עד 24 שעות לפני התור, בהודעת וואטסאפ.'],
+  ['איך משלמים?','בסטודיו, בסוף הטיפול: מזומן, אשראי או ביט.']
+];
+$('faqList').innerHTML=FAQ.map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
